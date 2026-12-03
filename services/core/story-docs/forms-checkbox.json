@@ -1,0 +1,111 @@
+{
+  "components": {
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "Checkbox",
+      "path": "./src/components/checkbox/checkbox.stories.tsx",
+      "import": "import { Checkbox } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-checkbox--unchecked": {
+          "id": "forms-checkbox--unchecked",
+          "name": "Unchecked",
+          "snippet": "const Unchecked = () => <Checkbox aria-label=\"Accept\" />;",
+          "template": [
+            "const Unchecked = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accept\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-checkbox--checked": {
+          "id": "forms-checkbox--checked",
+          "name": "Checked",
+          "snippet": "const Checked = () => <Checkbox aria-label=\"Accept\" defaultChecked />;",
+          "template": [
+            "const Checked = () => <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Accept\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-checkbox--with-label": {
+          "id": "forms-checkbox--with-label",
+          "name": "With label",
+          "snippet": "const WithLabel = () => (\n  <Checkbox aria-label={undefined} label=\"I accept the terms\" />\n);",
+          "template": [
+            "const WithLabel = () => (\n  <Checkbox",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"I accept the terms\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-checkbox--all-states": {
+          "id": "forms-checkbox--all-states",
+          "name": "All states (Figma grid)",
+          "snippet": "const AllStates = () => (\n  <div className=\"grid grid-cols-4 items-center gap-m\">\n    {[false, true].map((checked) =>\n      STATES.map((s) => (\n        <Checkbox\n          key={String(checked) + s}\n          aria-label={s}\n          defaultChecked={checked}\n          disabled={s === \"disabled\"}\n          data-hover={s === \"hover\" || undefined}\n          data-focus={s === \"focus\" || undefined}\n        />\n      )),\n    )}\n  </div>\n);",
+          "template": [
+            "const AllStates = () => (\n  <div className=\"grid grid-cols-4 items-center gap-m\">\n    {[false, true].map((checked) =>\n      STATES.map((s) => (\n        <Checkbox\n          key={String(checked) + s}\n          aria-label={s}\n          defaultChecked={checked}\n          disabled={s === \"disabled\"}\n          data-hover={s === \"hover\" || undefined}\n          data-focus={s === \"focus\" || undefined}\n        />\n      )),\n    )}\n  </div>\n);"
+          ],
+          "description": "Figma grid: unchecked and checked × Resting, Hover, Focus, Disabled."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

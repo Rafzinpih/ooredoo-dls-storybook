@@ -1,0 +1,332 @@
+{
+  "components": {
+    "forms-input": {
+      "id": "forms-input",
+      "path": "./src/components/input/input.stories.tsx",
+      "name": "Input",
+      "description": "Single-line text field with label, hint and status. Use it for names, numbers, e-mail,\nphone, codes. For several lines use `Textarea`; to pick from a list use `Dropdown`;\nfor site search use `Search`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Input",
+        "exportName": "Input",
+        "filePath": "src/components/input/input.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Field label (Figma: `Label` + `Show Label`). Shown above the box once the field has a value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Helper text under the box (Figma: `Hint` + `Show Helper Text`). Turns red/green with `status`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "Validation result (Figma: `State=Error` / `State=Success`). Error also sets `aria-invalid`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "leadingIcon": {
+            "name": "leadingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon at the start of the box (Figma: `Show Leading Icon` + icon). Phosphor icon, 24 px.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "trailingIcon": {
+            "name": "trailingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Anything at the end of the box: icon, payment-method logo… (Figma: `Show Trailing Icon` + `Close` / `Payment Method`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "clearable": {
+            "name": "clearable",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows a clear (×) button while the field has a value (Figma: `Close` icon). Works controlled and uncontrolled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called after the clear button empties the field (implies `clearable`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "clearLabel": {
+            "name": "clearLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name for the clear button.",
+            "defaultValue": {
+              "value": "\"Clear\""
+            },
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          },
+          "wrapperClassName": {
+            "name": "wrapperClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class for the outer wrapper (label + box + hint). `className` goes on the `<input>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InputProps",
+              "fileName": "src/components/input/input.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InputProps",
+                "fileName": "src/components/input/input.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Field label (Figma: `Label` + `Show Label`). Shown above the box once the field has a value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Helper text under the box (Figma: `Hint` + `Show Helper Text`). Turns red/green with `status`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Validation result (Figma: `State=Error` / `State=Success`). Error also sets `aria-invalid`.",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"success\""
+            }
+          }
+        },
+        "leadingIcon": {
+          "name": "leadingIcon",
+          "description": "Icon at the start of the box (Figma: `Show Leading Icon` + icon). Phosphor icon, 24 px.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "trailingIcon": {
+          "name": "trailingIcon",
+          "description": "Anything at the end of the box: icon, payment-method logo… (Figma: `Show Trailing Icon` + `Close` / `Payment Method`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "clearable": {
+          "name": "clearable",
+          "description": "Shows a clear (×) button while the field has a value (Figma: `Close` icon). Works controlled and uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "Called after the clear button empties the field (implies `clearable`).",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "clearLabel": {
+          "name": "clearLabel",
+          "description": "Accessible name for the clear button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Clear\""
+            }
+          }
+        },
+        "wrapperClassName": {
+          "name": "wrapperClassName",
+          "description": "Class for the outer wrapper (label + box + hint). `className` goes on the `<input>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

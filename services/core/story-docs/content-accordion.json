@@ -1,0 +1,37 @@
+{
+  "components": {
+    "content-accordion": {
+      "id": "content-accordion",
+      "name": "Accordion",
+      "path": "./src/components/accordion/accordion.stories.tsx",
+      "import": "import { Accordion, AccordionContent, AccordionItem, AccordionRow, AccordionTrigger } from '@ooredoo/dls-react';",
+      "stories": {
+        "content-accordion--default": {
+          "id": "content-accordion--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Accordion type=\"single\" collapsible defaultValue=\"bill\" className=\"w-full max-w-96\">\n    <AccordionItem value=\"bill\">\n      <AccordionTrigger amount={<Amount value=\"245\" />}>This month</AccordionTrigger>\n      <AccordionContent>\n        {ROWS.map((r, i) => (\n          <AccordionRow key={r} label={r} value={<Amount currency=\"QR\" value={String(10 * (i + 1))} />} />\n        ))}\n      </AccordionContent>\n    </AccordionItem>\n    <AccordionItem value=\"last\">\n      <AccordionTrigger amount={<Amount value=\"198\" cents=\"50\" />}>Last month</AccordionTrigger>\n      <AccordionContent>\n        <AccordionRow label=\"Local calls\" value={<Amount currency=\"QR\" value=\"98\" cents=\"50\" />} />\n      </AccordionContent>\n    </AccordionItem>\n  </Accordion>\n);",
+          "template": [
+            "const Default = () => (\n  <Accordion type=\"single\" collapsible defaultValue=\"bill\" className=\"w-full max-w-96\">\n    <AccordionItem value=\"bill\">\n      <AccordionTrigger amount={<Amount value=\"245\" />}>This month</AccordionTrigger>\n      <AccordionContent>\n        {ROWS.map((r, i) => (\n          <AccordionRow key={r} label={r} value={<Amount currency=\"QR\" value={String(10 * (i + 1))} />} />\n        ))}\n      </AccordionContent>\n    </AccordionItem>\n    <AccordionItem value=\"last\">\n      <AccordionTrigger amount={<Amount value=\"198\" cents=\"50\" />}>Last month</AccordionTrigger>\n      <AccordionContent>\n        <AccordionRow label=\"Local calls\" value={<Amount currency=\"QR\" value=\"98\" cents=\"50\" />} />\n      </AccordionContent>\n    </AccordionItem>\n  </Accordion>\n);"
+          ]
+        },
+        "content-accordion--collapsed": {
+          "id": "content-accordion--collapsed",
+          "name": "Collapsed",
+          "snippet": "const Collapsed = () => (\n  <Accordion type=\"multiple\" className=\"w-full max-w-96\">\n    <AccordionItem value=\"a\">\n      <AccordionTrigger amount={<Amount value=\"00\" />}>Title</AccordionTrigger>\n      <AccordionContent>\n        <AccordionRow label=\"This is a legend\" value={<Amount currency=\"QR\" value=\"00\" />} />\n      </AccordionContent>\n    </AccordionItem>\n  </Accordion>\n);",
+          "template": [
+            "const Collapsed = () => (\n  <Accordion type=\"multiple\" className=\"w-full max-w-96\">\n    <AccordionItem value=\"a\">\n      <AccordionTrigger amount={<Amount value=\"00\" />}>Title</AccordionTrigger>\n      <AccordionContent>\n        <AccordionRow label=\"This is a legend\" value={<Amount currency=\"QR\" value=\"00\" />} />\n      </AccordionContent>\n    </AccordionItem>\n  </Accordion>\n);"
+          ]
+        },
+        "content-accordion--arabic": {
+          "id": "content-accordion--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <Accordion type=\"single\" collapsible defaultValue=\"a\" className=\"w-full max-w-96\">\n    <AccordionItem value=\"a\">\n      <AccordionTrigger amount={<Amount value=\"245\" />}>هذا الشهر</AccordionTrigger>\n      <AccordionContent>\n        <AccordionRow label=\"مكالمات محلية\" value={<Amount currency=\"ر.ق\" value=\"10\" />} />\n        <AccordionRow label=\"بيانات\" value={<Amount currency=\"ر.ق\" value=\"20\" />} />\n      </AccordionContent>\n    </AccordionItem>\n  </Accordion>\n);",
+          "template": [
+            "const Arabic = () => (\n  <Accordion type=\"single\" collapsible defaultValue=\"a\" className=\"w-full max-w-96\">\n    <AccordionItem value=\"a\">\n      <AccordionTrigger amount={<Amount value=\"245\" />}>هذا الشهر</AccordionTrigger>\n      <AccordionContent>\n        <AccordionRow label=\"مكالمات محلية\" value={<Amount currency=\"ر.ق\" value=\"10\" />} />\n        <AccordionRow label=\"بيانات\" value={<Amount currency=\"ر.ق\" value=\"20\" />} />\n      </AccordionContent>\n    </AccordionItem>\n  </Accordion>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,202 @@
+{
+  "components": {
+    "overlays-drawer": {
+      "id": "overlays-drawer",
+      "name": "SheetContent",
+      "path": "./src/components/drawer/drawer.stories.tsx",
+      "import": "import {\n  Button,\n  Drawer,\n  DrawerClose,\n  DrawerContent,\n  DrawerDescription,\n  DrawerTitle,\n  DrawerTrigger,\n  Sheet,\n  SheetClose,\n  SheetContent,\n  SheetDescription,\n  SheetFooter,\n  SheetHeader,\n  SheetTitle,\n  SheetTrigger,\n} from '@ooredoo/dls-react';",
+      "stories": {
+        "overlays-drawer--right": {
+          "id": "overlays-drawer--right",
+          "name": "Right",
+          "snippet": "const Right = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent side=\"right\" close>\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;",
+          "template": [
+            "const Right = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"right\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": " close",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "close",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;"
+          ]
+        },
+        "overlays-drawer--left": {
+          "id": "overlays-drawer--left",
+          "name": "Left",
+          "snippet": "const Left = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent side=\"left\" close>\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;",
+          "template": [
+            "const Left = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": " close",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "close",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;"
+          ]
+        },
+        "overlays-drawer--bottom": {
+          "id": "overlays-drawer--bottom",
+          "name": "Bottom",
+          "snippet": "const Bottom = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent side=\"bottom\" close>\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;",
+          "template": [
+            "const Bottom = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"bottom\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": " close",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "close",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;"
+          ]
+        },
+        "overlays-drawer--modal": {
+          "id": "overlays-drawer--modal",
+          "name": "Modal",
+          "snippet": "const Modal = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent side=\"modal\" close>\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;",
+          "template": [
+            "const Modal = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"modal\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": " close",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "close",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;"
+          ]
+        },
+        "overlays-drawer--full-screen": {
+          "id": "overlays-drawer--full-screen",
+          "name": "Full screen",
+          "snippet": "const FullScreen = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent side=\"full\" close>\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;",
+          "template": [
+            "const FullScreen = () => <Sheet defaultOpen>\n  <SheetTrigger asChild>\n    <Button>Open sheet</Button>\n  </SheetTrigger>\n  <SheetContent",
+            {
+              "kind": "attr",
+              "arg": "side",
+              "text": " side=\"full\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "close",
+              "text": " close",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "side",
+                "close",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">\n    <SheetHeader>\n      <SheetTitle>Roaming packs</SheetTitle>\n      <SheetDescription>Choose a pack for your trip.</SheetDescription>\n    </SheetHeader>\n    <p className=\"text-b2\">Content goes here.</p>\n    <SheetFooter>\n      <Button>Continue</Button>\n      <SheetClose asChild>\n        <Button variant=\"tertiary\">Cancel</Button>\n      </SheetClose>\n    </SheetFooter>\n  </SheetContent>\n</Sheet>;"
+          ]
+        },
+        "overlays-drawer--bottom-sheet": {
+          "id": "overlays-drawer--bottom-sheet",
+          "name": "Bottom sheet (draggable)",
+          "snippet": "const BottomSheet = () => (\n  <Drawer defaultOpen>\n    <DrawerTrigger asChild>\n      <Button>Open drawer</Button>\n    </DrawerTrigger>\n    <DrawerContent>\n      <DrawerTitle>Add-ons</DrawerTitle>\n      <DrawerDescription>Swipe down or tap outside to close.</DrawerDescription>\n      <DrawerClose asChild>\n        <Button variant=\"secondary\">Done</Button>\n      </DrawerClose>\n    </DrawerContent>\n  </Drawer>\n);",
+          "template": [
+            "const BottomSheet = () => (\n  <Drawer defaultOpen>\n    <DrawerTrigger asChild>\n      <Button>Open drawer</Button>\n    </DrawerTrigger>\n    <DrawerContent>\n      <DrawerTitle>Add-ons</DrawerTitle>\n      <DrawerDescription>Swipe down or tap outside to close.</DrawerDescription>\n      <DrawerClose asChild>\n        <Button variant=\"secondary\">Done</Button>\n      </DrawerClose>\n    </DrawerContent>\n  </Drawer>\n);"
+          ]
+        },
+        "overlays-drawer--bottom-sheet-handle": {
+          "id": "overlays-drawer--bottom-sheet-handle",
+          "name": "Bottom sheet with handle",
+          "snippet": "const BottomSheetHandle = () => (\n  <Drawer defaultOpen>\n    <DrawerContent grabber=\"handle\">\n      <DrawerTitle>Add-ons</DrawerTitle>\n      <DrawerDescription>With the handle instead of the arrow.</DrawerDescription>\n    </DrawerContent>\n  </Drawer>\n);",
+          "template": [
+            "const BottomSheetHandle = () => (\n  <Drawer defaultOpen>\n    <DrawerContent grabber=\"handle\">\n      <DrawerTitle>Add-ons</DrawerTitle>\n      <DrawerDescription>With the handle instead of the arrow.</DrawerDescription>\n    </DrawerContent>\n  </Drawer>\n);"
+          ]
+        },
+        "overlays-drawer--arabic": {
+          "id": "overlays-drawer--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <Sheet defaultOpen>\n    <SheetContent side=\"right\" closeLabel=\"إغلاق\">\n      <SheetHeader>\n        <SheetTitle>باقات التجوال</SheetTitle>\n        <SheetDescription>اختر باقة لرحلتك.</SheetDescription>\n      </SheetHeader>\n    </SheetContent>\n  </Sheet>\n);",
+          "template": [
+            "const Arabic = () => (\n  <Sheet defaultOpen>\n    <SheetContent side=\"right\" closeLabel=\"إغلاق\">\n      <SheetHeader>\n        <SheetTitle>باقات التجوال</SheetTitle>\n        <SheetDescription>اختر باقة لرحلتك.</SheetDescription>\n      </SheetHeader>\n    </SheetContent>\n  </Sheet>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

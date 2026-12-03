@@ -1,0 +1,163 @@
+{
+  "components": {
+    "content-label-status-chip": {
+      "id": "content-label-status-chip",
+      "name": "Label",
+      "path": "./src/components/label/label.stories.tsx",
+      "import": "import { CheckCircle } from '@phosphor-icons/react';\nimport { Label, Link } from '@ooredoo/dls-react';",
+      "stories": {
+        "content-label-status-chip--neutral": {
+          "id": "content-label-status-chip--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => (\n  <Label status=\"neutral\" fill showLeadingIcon>\n    label\n  </Label>\n);",
+          "template": [
+            "const Neutral = () => (\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLeadingIcon",
+              "text": " showLeadingIcon",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "fill",
+                "showLeadingIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    label",
+              "space": "\n    "
+            },
+            "\n  </Label>\n);"
+          ]
+        },
+        "content-label-status-chip--positive": {
+          "id": "content-label-status-chip--positive",
+          "name": "Positive",
+          "snippet": "const Positive = () => (\n  <Label status=\"positive\" fill showLeadingIcon>\n    Active\n  </Label>\n);",
+          "template": [
+            "const Positive = () => (\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"positive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLeadingIcon",
+              "text": " showLeadingIcon",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "fill",
+                "showLeadingIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Active",
+              "space": "\n    "
+            },
+            "\n  </Label>\n);"
+          ]
+        },
+        "content-label-status-chip--negative": {
+          "id": "content-label-status-chip--negative",
+          "name": "Negative",
+          "snippet": "const Negative = () => (\n  <Label status=\"negative\" fill showLeadingIcon>\n    Expired\n  </Label>\n);",
+          "template": [
+            "const Negative = () => (\n  <Label",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"negative\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "fill",
+              "text": " fill",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "showLeadingIcon",
+              "text": " showLeadingIcon",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "fill",
+                "showLeadingIcon",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Expired",
+              "space": "\n    "
+            },
+            "\n  </Label>\n);"
+          ]
+        },
+        "content-label-status-chip--all-variants": {
+          "id": "content-label-status-chip--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {[true, false].map((fill) => (\n      <div key={String(fill)} className=\"flex flex-wrap items-center gap-lg\">\n        {STATUSES.map((s) => (\n          <Label key={s} status={s} fill={fill}>\n            label\n          </Label>\n        ))}\n      </div>\n    ))}\n    <div className=\"flex flex-wrap items-center gap-lg\">\n      <Label status=\"positive\" trailingIcon={<CheckCircle weight=\"fill\" aria-hidden />}>\n        label\n      </Label>\n      <Label\n        status=\"warning\"\n        link={\n          <Link variant=\"inline\" href=\"#\">\n            Renew\n          </Link>\n        }\n      >\n        Expiring soon\n      </Label>\n      <Label status=\"informative\" showLeadingIcon={false}>\n        No icon\n      </Label>\n    </div>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {[true, false].map((fill) => (\n      <div key={String(fill)} className=\"flex flex-wrap items-center gap-lg\">\n        {STATUSES.map((s) => (\n          <Label key={s} status={s} fill={fill}>\n            label\n          </Label>\n        ))}\n      </div>\n    ))}\n    <div className=\"flex flex-wrap items-center gap-lg\">\n      <Label status=\"positive\" trailingIcon={<CheckCircle weight=\"fill\" aria-hidden />}>\n        label\n      </Label>\n      <Label\n        status=\"warning\"\n        link={\n          <Link variant=\"inline\" href=\"#\">\n            Renew\n          </Link>\n        }\n      >\n        Expiring soon\n      </Label>\n      <Label status=\"informative\" showLeadingIcon={false}>\n        No icon\n      </Label>\n    </div>\n  </div>\n);"
+          ],
+          "description": "Same grid as Figma: the five statuses, filled and not filled, plus link and trailing icon."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

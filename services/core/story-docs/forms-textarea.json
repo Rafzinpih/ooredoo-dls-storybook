@@ -1,0 +1,317 @@
+{
+  "components": {
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "name": "Textarea",
+      "path": "./src/components/textarea/textarea.stories.tsx",
+      "import": "import { Textarea } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-textarea--empty": {
+          "id": "forms-textarea--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Textarea label=\"Label\" placeholder=\"Placeholder\" hint=\"Hint text\" />\n);",
+          "template": [
+            "const Empty = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Label\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Placeholder\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"Hint text\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-textarea--populated": {
+          "id": "forms-textarea--populated",
+          "name": "Populated",
+          "snippet": "const Populated = () => (\n  <Textarea\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Input text\"\n  />\n);",
+          "template": [
+            "const Populated = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-textarea--with-counter": {
+          "id": "forms-textarea--with-counter",
+          "name": "With counter",
+          "snippet": "const WithCounter = () => (\n  <Textarea\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Great service\"\n    maxLength={200}\n    showCounter\n  />\n);",
+          "template": [
+            "const WithCounter = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Great service\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "maxLength",
+              "text": "\n    maxLength={200}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "showCounter",
+              "text": "\n    showCounter",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "maxLength",
+                "showCounter"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-textarea--error": {
+          "id": "forms-textarea--error",
+          "name": "Error",
+          "snippet": "const Error = () => (\n  <Textarea\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Tell us a bit more\"\n    defaultValue=\"Input text\"\n    status=\"error\"\n  />\n);",
+          "template": [
+            "const Error = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Tell us a bit more\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-textarea--success": {
+          "id": "forms-textarea--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Textarea\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Input text\"\n    status=\"success\"\n  />\n);",
+          "template": [
+            "const Success = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-textarea--disabled": {
+          "id": "forms-textarea--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Textarea\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Input text\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Textarea",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

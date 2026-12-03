@@ -1,0 +1,256 @@
+{
+  "components": {
+    "content-label-status-chip": {
+      "id": "content-label-status-chip",
+      "path": "./src/components/label/label.stories.tsx",
+      "name": "Label",
+      "description": "Status chip that tells the state of something: neutral, positive (e.g. \"Active\"),\nnegative (\"Expired\"), warning (\"Expiring soon\"), informative (\"New\").\nNot interactive. Not a form label. For marketing tags on cards, use `Tag`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Label",
+        "exportName": "Label",
+        "filePath": "src/components/label/label.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"negative\" | \"positive\" | \"informative\" | \"warning\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"negative\""
+                },
+                {
+                  "value": "\"positive\""
+                },
+                {
+                  "value": "\"informative\""
+                },
+                {
+                  "value": "\"warning\""
+                }
+              ]
+            },
+            "description": "Figma `Status`.",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/components/label/label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/components/label/label.tsx"
+              }
+            ]
+          },
+          "fill": {
+            "name": "fill",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Figma `Fill`: tinted background. `false` = text and icon only.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/components/label/label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/components/label/label.tsx"
+              }
+            ]
+          },
+          "showLeadingIcon": {
+            "name": "showLeadingIcon",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Figma `Show Leading Icon` (Arabic set: `Show Icon`): the status icon before the text.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/components/label/label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/components/label/label.tsx"
+              }
+            ]
+          },
+          "trailingIcon": {
+            "name": "trailingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon after the text (Figma: `Show Trailing Icon`; Figma's default is a filled CheckCircle).",
+            "defaultValue": null,
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/components/label/label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/components/label/label.tsx"
+              }
+            ]
+          },
+          "link": {
+            "name": "link",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A link after the text (Figma: `Show Link`), e.g. `<Link variant=\"inline\" href=\"…\">Renew</Link>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/components/label/label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/components/label/label.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The status text (Figma: the label text; `Show Text=False` → leave empty for an icon-only chip, and add `aria-label`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "LabelProps",
+              "fileName": "src/components/label/label.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LabelProps",
+                "fileName": "src/components/label/label.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "Figma `Status`.",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"negative\" | \"positive\" | \"informative\" | \"warning\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "negative",
+              "positive",
+              "informative",
+              "warning"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"negative\" | \"positive\" | \"informative\" | \"warning\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "fill": {
+          "name": "fill",
+          "description": "Figma `Fill`: tinted background. `false` = text and icon only.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "showLeadingIcon": {
+          "name": "showLeadingIcon",
+          "description": "Figma `Show Leading Icon` (Arabic set: `Show Icon`): the status icon before the text.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "trailingIcon": {
+          "name": "trailingIcon",
+          "description": "Icon after the text (Figma: `Show Trailing Icon`; Figma's default is a filled CheckCircle).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "link": {
+          "name": "link",
+          "description": "A link after the text (Figma: `Show Link`), e.g. `<Link variant=\"inline\" href=\"…\">Renew</Link>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The status text (Figma: the label text; `Show Text=False` → leave empty for an icon-only chip, and add `aria-label`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "components": {
+    "navigation-pagination": {
+      "id": "navigation-pagination",
+      "name": "Pagination",
+      "path": "./src/components/pagination/pagination.stories.tsx",
+      "import": "import { Pagination, PaginationItem } from '@ooredoo/dls-react';",
+      "stories": {
+        "navigation-pagination--five-pages": {
+          "id": "navigation-pagination--five-pages",
+          "name": "5 pages or fewer",
+          "snippet": "const FivePages = (args) => {\n  const [page, setPage] = React.useState(args.page);\n  return <Pagination total={5} page={page} onPageChange={setPage} />;\n};",
+          "template": [
+            "const FivePages = (args) => {\n  const [page, setPage] = React.useState(args.page);\n  return <Pagination",
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={5}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "page",
+                "onPageChange",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " page={page} onPageChange={setPage} />;\n};"
+          ]
+        },
+        "navigation-pagination--many-pages": {
+          "id": "navigation-pagination--many-pages",
+          "name": "More than 5 pages (>10)",
+          "snippet": "const ManyPages = (args) => {\n  const [page, setPage] = React.useState(args.page);\n  return <Pagination total={11} page={page} onPageChange={setPage} />;\n};",
+          "template": [
+            "const ManyPages = (args) => {\n  const [page, setPage] = React.useState(args.page);\n  return <Pagination",
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": " total={11}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "page",
+                "onPageChange",
+                "total"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " page={page} onPageChange={setPage} />;\n};"
+          ]
+        },
+        "navigation-pagination--framed-numbers": {
+          "id": "navigation-pagination--framed-numbers",
+          "name": "Framed Number (Figma grid)",
+          "snippet": "const FramedNumbers = () => (\n  <div className=\"flex items-center gap-s\">\n    {STATES.map((s) => (\n      <PaginationItem\n        key={s}\n        current={s === \"current\"}\n        disabled={s === \"disabled\"}\n        data-hover={s === \"hover\" || undefined}\n        data-focus={s === \"focus\" || undefined}\n      >\n        1\n      </PaginationItem>\n    ))}\n  </div>\n);",
+          "template": [
+            "const FramedNumbers = () => (\n  <div className=\"flex items-center gap-s\">\n    {STATES.map((s) => (\n      <PaginationItem\n        key={s}\n        current={s === \"current\"}\n        disabled={s === \"disabled\"}\n        data-hover={s === \"hover\" || undefined}\n        data-focus={s === \"focus\" || undefined}\n      >\n        1\n      </PaginationItem>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Framed Number grid like Figma: Resting · Hover · Focus · Active (current) · Disabled."
+        },
+        "navigation-pagination--arabic": {
+          "id": "navigation-pagination--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = (args) => {\n  const [page, setPage] = React.useState(args.page);\n  return <Pagination\n    total={11}\n    labels={{\n      first: \"الصفحة الأولى\",\n      previous: \"السابق\",\n      next: \"التالي\",\n      last: \"الصفحة الأخيرة\",\n      page: (n) => `صفحة ${n}`,\n    }}\n    aria-label=\"ترقيم الصفحات\"\n    page={page}\n    onPageChange={setPage}\n  />;\n};",
+          "template": [
+            "const Arabic = (args) => {\n  const [page, setPage] = React.useState(args.page);\n  return <Pagination",
+            {
+              "kind": "attr",
+              "arg": "total",
+              "text": "\n    total={11}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "labels",
+              "text": "\n    labels={{\n      first: \"الصفحة الأولى\",\n      previous: \"السابق\",\n      next: \"التالي\",\n      last: \"الصفحة الأخيرة\",\n      page: (n) => `صفحة ${n}`,\n    }}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"ترقيم الصفحات\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "page",
+                "onPageChange",
+                "total",
+                "labels",
+                "aria-label"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    page={page}\n    onPageChange={setPage}\n  />;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

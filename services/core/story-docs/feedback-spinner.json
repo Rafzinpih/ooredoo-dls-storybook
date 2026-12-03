@@ -1,0 +1,46 @@
+{
+  "components": {
+    "feedback-spinner": {
+      "id": "feedback-spinner",
+      "name": "Spinner",
+      "path": "./src/components/spinner/spinner.stories.tsx",
+      "import": "import { Spinner } from '@ooredoo/dls-react';",
+      "stories": {
+        "feedback-spinner--red": {
+          "id": "feedback-spinner--red",
+          "name": "Red",
+          "snippet": "const Red = () => <Spinner className=\"text-primary\" />;",
+          "template": [
+            "const Red = () => <Spinner",
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"text-primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "className"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "feedback-spinner--colours": {
+          "id": "feedback-spinner--colours",
+          "name": "Colours",
+          "snippet": "const Colours = () => (\n  <div className=\"flex items-center gap-m\">\n    <Spinner className=\"size-16 text-primary\" />\n    <span className=\"rounded-md bg-primary p-s\">\n      <Spinner className=\"size-16 text-primary-foreground\" />\n    </span>\n    <Spinner className=\"size-16 text-selected\" />\n  </div>\n);",
+          "template": [
+            "const Colours = () => (\n  <div className=\"flex items-center gap-m\">\n    <Spinner className=\"size-16 text-primary\" />\n    <span className=\"rounded-md bg-primary p-s\">\n      <Spinner className=\"size-16 text-primary-foreground\" />\n    </span>\n    <Spinner className=\"size-16 text-selected\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,166 @@
+{
+  "components": {
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "name": "TabsList",
+      "path": "./src/components/tabs/tabs.stories.tsx",
+      "import": "import { DeviceMobileCamera } from '@phosphor-icons/react';\nimport { Tabs, TabsContent, TabsList, TabsTrigger } from '@ooredoo/dls-react';",
+      "stories": {
+        "navigation-tabs--large": {
+          "id": "navigation-tabs--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Tabs defaultValue=\"plans\">\n  <TabsList size=\"large\" variant=\"fill\" aria-label=\"Account sections\">\n    <TabsTrigger value=\"plans\">Plans</TabsTrigger>\n    <TabsTrigger value=\"usage\">Usage</TabsTrigger>\n    <TabsTrigger value=\"bills\">Bills</TabsTrigger>\n    <TabsTrigger value=\"locked\" disabled>\n      Locked\n    </TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"plans\" className=\"text-b2\">\n    Your plans\n  </TabsContent>\n  <TabsContent value=\"usage\" className=\"text-b2\">\n    Your usage\n  </TabsContent>\n  <TabsContent value=\"bills\" className=\"text-b2\">\n    Your bills\n  </TabsContent>\n</Tabs>;",
+          "template": [
+            "const Large = () => <Tabs defaultValue=\"plans\">\n  <TabsList",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"fill\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Account sections\">\n    <TabsTrigger value=\"plans\">Plans</TabsTrigger>\n    <TabsTrigger value=\"usage\">Usage</TabsTrigger>\n    <TabsTrigger value=\"bills\">Bills</TabsTrigger>\n    <TabsTrigger value=\"locked\" disabled>\n      Locked\n    </TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"plans\" className=\"text-b2\">\n    Your plans\n  </TabsContent>\n  <TabsContent value=\"usage\" className=\"text-b2\">\n    Your usage\n  </TabsContent>\n  <TabsContent value=\"bills\" className=\"text-b2\">\n    Your bills\n  </TabsContent>\n</Tabs>;"
+          ]
+        },
+        "navigation-tabs--medium": {
+          "id": "navigation-tabs--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <Tabs defaultValue=\"plans\">\n  <TabsList size=\"medium\" variant=\"fill\" aria-label=\"Account sections\">\n    <TabsTrigger value=\"plans\">Plans</TabsTrigger>\n    <TabsTrigger value=\"usage\">Usage</TabsTrigger>\n    <TabsTrigger value=\"bills\">Bills</TabsTrigger>\n    <TabsTrigger value=\"locked\" disabled>\n      Locked\n    </TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"plans\" className=\"text-b2\">\n    Your plans\n  </TabsContent>\n  <TabsContent value=\"usage\" className=\"text-b2\">\n    Your usage\n  </TabsContent>\n  <TabsContent value=\"bills\" className=\"text-b2\">\n    Your bills\n  </TabsContent>\n</Tabs>;",
+          "template": [
+            "const Medium = () => <Tabs defaultValue=\"plans\">\n  <TabsList",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"medium\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"fill\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Account sections\">\n    <TabsTrigger value=\"plans\">Plans</TabsTrigger>\n    <TabsTrigger value=\"usage\">Usage</TabsTrigger>\n    <TabsTrigger value=\"bills\">Bills</TabsTrigger>\n    <TabsTrigger value=\"locked\" disabled>\n      Locked\n    </TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"plans\" className=\"text-b2\">\n    Your plans\n  </TabsContent>\n  <TabsContent value=\"usage\" className=\"text-b2\">\n    Your usage\n  </TabsContent>\n  <TabsContent value=\"bills\" className=\"text-b2\">\n    Your bills\n  </TabsContent>\n</Tabs>;"
+          ]
+        },
+        "navigation-tabs--line": {
+          "id": "navigation-tabs--line",
+          "name": "Line",
+          "snippet": "const Line = () => <Tabs defaultValue=\"plans\">\n  <TabsList size=\"large\" variant=\"line\" aria-label=\"Account sections\">\n    <TabsTrigger value=\"plans\">Plans</TabsTrigger>\n    <TabsTrigger value=\"usage\">Usage</TabsTrigger>\n    <TabsTrigger value=\"bills\">Bills</TabsTrigger>\n    <TabsTrigger value=\"locked\" disabled>\n      Locked\n    </TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"plans\" className=\"text-b2\">\n    Your plans\n  </TabsContent>\n  <TabsContent value=\"usage\" className=\"text-b2\">\n    Your usage\n  </TabsContent>\n  <TabsContent value=\"bills\" className=\"text-b2\">\n    Your bills\n  </TabsContent>\n</Tabs>;",
+          "template": [
+            "const Line = () => <Tabs defaultValue=\"plans\">\n  <TabsList",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"line\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Account sections\">\n    <TabsTrigger value=\"plans\">Plans</TabsTrigger>\n    <TabsTrigger value=\"usage\">Usage</TabsTrigger>\n    <TabsTrigger value=\"bills\">Bills</TabsTrigger>\n    <TabsTrigger value=\"locked\" disabled>\n      Locked\n    </TabsTrigger>\n  </TabsList>\n  <TabsContent value=\"plans\" className=\"text-b2\">\n    Your plans\n  </TabsContent>\n  <TabsContent value=\"usage\" className=\"text-b2\">\n    Your usage\n  </TabsContent>\n  <TabsContent value=\"bills\" className=\"text-b2\">\n    Your bills\n  </TabsContent>\n</Tabs>;"
+          ]
+        },
+        "navigation-tabs--with-icon": {
+          "id": "navigation-tabs--with-icon",
+          "name": "With icon and subtitle",
+          "snippet": "const WithIcon = () => <Tabs defaultValue=\"a\">\n  <TabsList size=\"medium\" variant=\"fill\" aria-label=\"Lines\">\n    <TabsTrigger value=\"a\" icon={<DeviceMobileCamera />} subtitle=\"+974 5555\">\n      Mobile\n    </TabsTrigger>\n    <TabsTrigger value=\"b\" icon={<DeviceMobileCamera />} subtitle=\"+974 6666\">\n      Mobile 2\n    </TabsTrigger>\n  </TabsList>\n</Tabs>;",
+          "template": [
+            "const WithIcon = () => <Tabs defaultValue=\"a\">\n  <TabsList",
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"medium\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"fill\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "size",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " aria-label=\"Lines\">\n    <TabsTrigger value=\"a\" icon={<DeviceMobileCamera />} subtitle=\"+974 5555\">\n      Mobile\n    </TabsTrigger>\n    <TabsTrigger value=\"b\" icon={<DeviceMobileCamera />} subtitle=\"+974 6666\">\n      Mobile 2\n    </TabsTrigger>\n  </TabsList>\n</Tabs>;"
+          ]
+        },
+        "navigation-tabs--all-variants": {
+          "id": "navigation-tabs--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {([\"fill\", \"line\"] as const).map((variant) =>\n      ([\"large\", \"medium\"] as const).map((size) =>\n        [true, false].map((selected) => (\n          <div\n            key={variant + size + selected}\n            className=\"grid grid-cols-[10rem_repeat(5,7.5rem)] items-center gap-s\"\n          >\n            <span className=\"text-lg2 text-muted-foreground\">\n              {variant} · {size} · {selected ? \"selected\" : \"unselected\"}\n            </span>\n            {STATES.map((state) => (\n              <Tabs key={state} value={selected ? \"t\" : \"other\"}>\n                <TabsList size={size} variant={variant} aria-label={state}>\n                  <TabsTrigger\n                    value=\"t\"\n                    disabled={state === \"disabled\"}\n                    data-hover={state === \"hover\" || undefined}\n                    data-active={state === \"active\" || undefined}\n                    data-focus={state === \"focus\" || undefined}\n                  >\n                    Tab 01\n                  </TabsTrigger>\n                </TabsList>\n              </Tabs>\n            ))}\n          </div>\n        )),\n      ),\n    )}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {([\"fill\", \"line\"] as const).map((variant) =>\n      ([\"large\", \"medium\"] as const).map((size) =>\n        [true, false].map((selected) => (\n          <div\n            key={variant + size + selected}\n            className=\"grid grid-cols-[10rem_repeat(5,7.5rem)] items-center gap-s\"\n          >\n            <span className=\"text-lg2 text-muted-foreground\">\n              {variant} · {size} · {selected ? \"selected\" : \"unselected\"}\n            </span>\n            {STATES.map((state) => (\n              <Tabs key={state} value={selected ? \"t\" : \"other\"}>\n                <TabsList size={size} variant={variant} aria-label={state}>\n                  <TabsTrigger\n                    value=\"t\"\n                    disabled={state === \"disabled\"}\n                    data-hover={state === \"hover\" || undefined}\n                    data-active={state === \"active\" || undefined}\n                    data-focus={state === \"focus\" || undefined}\n                  >\n                    Tab 01\n                  </TabsTrigger>\n                </TabsList>\n              </Tabs>\n            ))}\n          </div>\n        )),\n      ),\n    )}\n  </div>\n);"
+          ],
+          "description": "Same grid as Figma: rows = size × selected, columns = Resting · Hover · Active · Focus · Disabled (forced)."
+        },
+        "navigation-tabs--arabic": {
+          "id": "navigation-tabs--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <Tabs defaultValue=\"a\">\n    <TabsList aria-label=\"أقسام\">\n      <TabsTrigger value=\"a\">الباقات</TabsTrigger>\n      <TabsTrigger value=\"b\">الاستخدام</TabsTrigger>\n      <TabsTrigger value=\"c\">الفواتير</TabsTrigger>\n    </TabsList>\n  </Tabs>\n);",
+          "template": [
+            "const Arabic = () => (\n  <Tabs defaultValue=\"a\">\n    <TabsList aria-label=\"أقسام\">\n      <TabsTrigger value=\"a\">الباقات</TabsTrigger>\n      <TabsTrigger value=\"b\">الاستخدام</TabsTrigger>\n      <TabsTrigger value=\"c\">الفواتير</TabsTrigger>\n    </TabsList>\n  </Tabs>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

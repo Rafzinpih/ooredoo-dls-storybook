@@ -1,0 +1,53 @@
+{
+  "components": {
+    "content-badge": {
+      "id": "content-badge",
+      "path": "./src/components/badge/badge.stories.tsx",
+      "name": "Badge",
+      "description": "Small counter, e.g. items in a cart or unread messages. Put it on a Button with `badge={<Badge>2</Badge>}`.\nGive screen readers context with `aria-label` (e.g. `aria-label=\"2 items in cart\"`).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Badge",
+        "exportName": "Badge",
+        "filePath": "src/components/badge/badge.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The count (Figma: the number text; `Show Number=False` → leave empty for a plain dot). Keep it short (1–2 characters, e.g. 9+).",
+            "defaultValue": null,
+            "parent": {
+              "name": "BadgeProps",
+              "fileName": "src/components/badge/badge.tsx"
+            },
+            "declarations": [
+              {
+                "name": "BadgeProps",
+                "fileName": "src/components/badge/badge.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "The count (Figma: the number text; `Show Number=False` → leave empty for a plain dot). Keep it short (1–2 characters, e.g. 9+).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

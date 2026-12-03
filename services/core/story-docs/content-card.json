@@ -1,0 +1,405 @@
+{
+  "components": {
+    "content-card": {
+      "id": "content-card",
+      "name": "Card",
+      "path": "./src/components/card/card.stories.tsx",
+      "import": "import { Card } from '@ooredoo/dls-react';\nimport { Receipt, SimCard } from '@phosphor-icons/react';",
+      "stories": {
+        "content-card--icon": {
+          "id": "content-card--icon",
+          "name": "Icon",
+          "snippet": "const Icon = () => (\n  <Card\n    href=\"#\"\n    subtitle=\"Subtitle\"\n    title=\"Title\"\n    icon={<SimCard weight=\"regular\" />}\n    orientation=\"vertical\"\n    size=\"large\"\n  />\n);",
+          "template": [
+            "const Icon = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<SimCard weight=\"regular\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "subtitle",
+                "title",
+                "icon",
+                "orientation",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "content-card--horizontal": {
+          "id": "content-card--horizontal",
+          "name": "Horizontal",
+          "snippet": "const Horizontal = () => (\n  <Card\n    href=\"#\"\n    subtitle=\"Subtitle\"\n    title=\"Title\"\n    icon={<SimCard weight=\"regular\" />}\n    orientation=\"horizontal\"\n    size=\"medium\"\n  />\n);",
+          "template": [
+            "const Horizontal = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<SimCard weight=\"regular\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "subtitle",
+                "title",
+                "icon",
+                "orientation",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "content-card--image-vertical": {
+          "id": "content-card--image-vertical",
+          "name": "Image (vertical)",
+          "snippet": "const ImageVertical = () => (\n  <Card\n    href=\"#\"\n    subtitle=\"Subtitle\"\n    title=\"Title\"\n    icon={undefined}\n    orientation=\"vertical\"\n    size=\"large\"\n    image={<img src={IMG} alt=\"\" />}\n  />\n);",
+          "template": [
+            "const ImageVertical = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={<img src={IMG} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "subtitle",
+                "title",
+                "icon",
+                "orientation",
+                "size",
+                "image"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `IMG` could not be resolved statically."
+        },
+        "content-card--image-horizontal": {
+          "id": "content-card--image-horizontal",
+          "name": "Image (horizontal)",
+          "snippet": "const ImageHorizontal = () => (\n  <Card\n    href=\"#\"\n    subtitle=\"Subtitle\"\n    title=\"Title\"\n    icon={undefined}\n    orientation=\"horizontal\"\n    size=\"medium\"\n    image={<img src={IMG} alt=\"\" />}\n  />\n);",
+          "template": [
+            "const ImageHorizontal = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={undefined}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"horizontal\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"medium\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "image",
+              "text": "\n    image={<img src={IMG} alt=\"\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "subtitle",
+                "title",
+                "icon",
+                "orientation",
+                "size",
+                "image"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ],
+          "warning": "Incomplete snippet: `IMG` could not be resolved statically."
+        },
+        "content-card--disabled": {
+          "id": "content-card--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Card\n    href=\"#\"\n    subtitle=\"Subtitle\"\n    title=\"Title\"\n    icon={<SimCard weight=\"regular\" />}\n    orientation=\"vertical\"\n    size=\"large\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"Subtitle\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"Title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<SimCard weight=\"regular\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "subtitle",
+                "title",
+                "icon",
+                "orientation",
+                "size",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "content-card--all-variants": {
+          "id": "content-card--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m bg-surface-subtle p-s\">\n    {([\"large\", \"medium\"] as const).map((size) => (\n      <div key={size} className=\"grid grid-cols-[repeat(5,15rem)] gap-s\">\n        {STATES.map((s) => (\n          <Card\n            key={s}\n            href=\"#\"\n            size={size}\n            icon={<Receipt />}\n            subtitle=\"Subtitle\"\n            title=\"Title\"\n            disabled={s === \"disabled\"}\n            data-hover={s === \"hover\" || undefined}\n            data-focus={s === \"focus\" || undefined}\n            data-active={s === \"active\" || undefined}\n          />\n        ))}\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m bg-surface-subtle p-s\">\n    {([\"large\", \"medium\"] as const).map((size) => (\n      <div key={size} className=\"grid grid-cols-[repeat(5,15rem)] gap-s\">\n        {STATES.map((s) => (\n          <Card\n            key={s}\n            href=\"#\"\n            size={size}\n            icon={<Receipt />}\n            subtitle=\"Subtitle\"\n            title=\"Title\"\n            disabled={s === \"disabled\"}\n            data-hover={s === \"hover\" || undefined}\n            data-focus={s === \"focus\" || undefined}\n            data-active={s === \"active\" || undefined}\n          />\n        ))}\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Figma grid for the icon card: Resting · Hover · Focus · Disabled · Active (forced)."
+        },
+        "content-card--arabic": {
+          "id": "content-card--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <Card\n    href=\"#\"\n    subtitle=\"فواتيري\"\n    title=\"الفواتير\"\n    icon={<Receipt />}\n    orientation=\"vertical\"\n    size=\"large\"\n  />\n);",
+          "template": [
+            "const Arabic = () => (\n  <Card",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "subtitle",
+              "text": "\n    subtitle=\"فواتيري\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"الفواتير\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<Receipt />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "orientation",
+              "text": "\n    orientation=\"vertical\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "subtitle",
+                "title",
+                "icon",
+                "orientation",
+                "size"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

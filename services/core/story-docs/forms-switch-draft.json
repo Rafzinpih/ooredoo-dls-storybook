@@ -1,0 +1,173 @@
+{
+  "components": {
+    "forms-switch-draft": {
+      "id": "forms-switch-draft",
+      "name": "Switch",
+      "path": "./src/components/switch/switch.stories.tsx",
+      "import": "import { Switch } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-switch-draft--off": {
+          "id": "forms-switch-draft--off",
+          "name": "Off",
+          "snippet": "const Off = () => <Switch aria-label=\"Data roaming\" />;",
+          "template": [
+            "const Off = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Data roaming\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-switch-draft--on": {
+          "id": "forms-switch-draft--on",
+          "name": "On",
+          "snippet": "const On = () => <Switch aria-label=\"Data roaming\" defaultChecked />;",
+          "template": [
+            "const On = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Data roaming\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-switch-draft--disabled": {
+          "id": "forms-switch-draft--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Switch aria-label=\"Data roaming\" disabled />;",
+          "template": [
+            "const Disabled = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Data roaming\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-switch-draft--disabled-on": {
+          "id": "forms-switch-draft--disabled-on",
+          "name": "Disabled on",
+          "snippet": "const DisabledOn = () => (\n  <Switch aria-label=\"Data roaming\" disabled defaultChecked />\n);",
+          "template": [
+            "const DisabledOn = () => (\n  <Switch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Data roaming\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultChecked",
+              "text": " defaultChecked",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "disabled",
+                "defaultChecked"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-switch-draft--with-label": {
+          "id": "forms-switch-draft--with-label",
+          "name": "With label",
+          "snippet": "const WithLabel = () => <Switch aria-label={undefined} label=\"Data roaming\" />;",
+          "template": [
+            "const WithLabel = () => <Switch",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label={undefined}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Data roaming\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

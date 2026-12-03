@@ -1,0 +1,291 @@
+{
+  "v": 1,
+  "components": {
+    "content-accordion": {
+      "id": "content-accordion",
+      "name": "Accordion",
+      "description": "Root. `type=\"single\"` (one open at a time, Figma \"single-expand\") or `type=\"multiple\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-accordion.json#/components/content-accordion"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-accordion.json#/components/content-accordion"
+      }
+    },
+    "content-badge": {
+      "id": "content-badge",
+      "name": "Badge",
+      "description": "Small counter, e.g. items in a cart or unread messages. Put it on a Button with `badge={<Badge>2</Badge>}`.\nGive screen readers context with `aria-label` (e.g. `aria-label=\"2 items in cart\"`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-badge.json#/components/content-badge"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-badge.json#/components/content-badge"
+      }
+    },
+    "navigation-breadcrumb": {
+      "id": "navigation-breadcrumb",
+      "name": "Breadcrumb",
+      "description": "Wrapper: a `<nav aria-label=\"Breadcrumb\">`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-breadcrumb.json#/components/navigation-breadcrumb"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-breadcrumb.json#/components/navigation-breadcrumb"
+      }
+    },
+    "actions-button": {
+      "id": "actions-button",
+      "name": "Button",
+      "description": "Ooredoo button for actions. Use **primary** for the one main action on a screen,\n**secondary** for other actions next to it, **tertiary** for low-emphasis actions.\nFor navigation to another page, prefer a Link (or `asChild` with an `<a>`).",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-button.json#/components/actions-button"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-button.json#/components/actions-button"
+      }
+    },
+    "content-card": {
+      "id": "content-card",
+      "name": "Card",
+      "description": "A card that links to another page. Use it for entry points like \"My plan\", \"Bills\", \"Roaming\".\nDon't use it for content that isn't a link — use a plain container instead.",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-card.json#/components/content-card"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-card.json#/components/content-card"
+      }
+    },
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "name": "Checkbox",
+      "description": "Turn one option on or off, or pick several options from a list. For one choice of many, use `RadioGroup`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-checkbox.json#/components/forms-checkbox"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-checkbox.json#/components/forms-checkbox"
+      }
+    },
+    "overlays-drawer": {
+      "id": "overlays-drawer",
+      "name": "SheetContent",
+      "description": "The panel itself, with overlay and close button. Put a <SheetTitle> inside (required for screen readers).",
+      "docgen": {
+        "$ref": "../services/core/docgen/overlays-drawer.json#/components/overlays-drawer"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/overlays-drawer.json#/components/overlays-drawer"
+      }
+    },
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "name": "Dropdown",
+      "description": "Pick one option from a list. Use for 5+ options or when space is tight.\nFor 2 options use `Toggle`, for a few visible options use `RadioGroup`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-dropdown.json#/components/forms-dropdown"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-dropdown.json#/components/forms-dropdown"
+      }
+    },
+    "feedback-flag": {
+      "id": "feedback-flag",
+      "name": "Flag",
+      "description": "A short coloured tab on a card or image: promos, \"New\", stock status.\nFor a status pill inside content use `Label`; for a full message use `InlineMessage`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-flag.json#/components/feedback-flag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-flag.json#/components/feedback-flag"
+      }
+    },
+    "feedback-inline-message": {
+      "id": "feedback-inline-message",
+      "name": "InlineMessage",
+      "description": "A message that stays on the page, next to the content it's about: an explanation, a warning\nor the result of an action. For short-lived feedback use `toast()`; for a small tag on a card\nuse `Flag`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-inline-message.json#/components/feedback-inline-message"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-inline-message.json#/components/feedback-inline-message"
+      }
+    },
+    "forms-input": {
+      "id": "forms-input",
+      "name": "Input",
+      "description": "Single-line text field with label, hint and status. Use it for names, numbers, e-mail,\nphone, codes. For several lines use `Textarea`; to pick from a list use `Dropdown`;\nfor site search use `Search`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-input.json#/components/forms-input"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-input.json#/components/forms-input"
+      }
+    },
+    "content-label-status-chip": {
+      "id": "content-label-status-chip",
+      "name": "Label",
+      "description": "Status chip that tells the state of something: neutral, positive (e.g. \"Active\"),\nnegative (\"Expired\"), warning (\"Expiring soon\"), informative (\"New\").\nNot interactive. Not a form label. For marketing tags on cards, use `Tag`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-label-status-chip.json#/components/content-label-status-chip"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-label-status-chip.json#/components/content-label-status-chip"
+      }
+    },
+    "actions-link": {
+      "id": "actions-link",
+      "name": "Link",
+      "description": "Ooredoo text link. Use it to **navigate** (to a page, section or file).\nFor actions that don't navigate, use `Button variant=\"tertiary\"`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/actions-link.json#/components/actions-link"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/actions-link.json#/components/actions-link"
+      }
+    },
+    "navigation-pagination": {
+      "id": "navigation-pagination",
+      "name": "Pagination",
+      "description": "Moves through pages of a long list. Renders a `<nav aria-label=\"Pagination\">`.\nArrows flip automatically in Arabic.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-pagination.json#/components/navigation-pagination"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-pagination.json#/components/navigation-pagination"
+      }
+    },
+    "feedback-progress-bar": {
+      "id": "feedback-progress-bar",
+      "name": "ProgressBar",
+      "description": "Shows how far along something is. Use **linear** for a percentage (upload, data used),\n**stepper** for a multi-step flow (checkout step 2 of 4). For \"busy, unknown time\" use `Spinner`.\nGive it an `aria-label` (e.g. \"Checkout progress\").",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-progress-bar.json#/components/feedback-progress-bar"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-progress-bar.json#/components/feedback-progress-bar"
+      }
+    },
+    "forms-radiogroup": {
+      "id": "forms-radiogroup",
+      "name": "RadioGroup",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-radiogroup.json#/components/forms-radiogroup"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-radiogroup.json#/components/forms-radiogroup"
+      }
+    },
+    "forms-search": {
+      "id": "forms-search",
+      "name": "Search",
+      "description": "Search box for finding pages, products or help topics. For a form field, use `Input`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-search.json#/components/forms-search"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-search.json#/components/forms-search"
+      }
+    },
+    "feedback-spinner": {
+      "id": "feedback-spinner",
+      "name": "Spinner",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-spinner.json#/components/feedback-spinner"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-spinner.json#/components/feedback-spinner"
+      }
+    },
+    "forms-switch-draft": {
+      "id": "forms-switch-draft",
+      "name": "Switch",
+      "description": "On/off setting that applies immediately (e.g. \"Data roaming\"). Figma: `Selected` → `checked`,\n`State=Disabled` → `disabled`. For choices that need a Save button, use `Checkbox`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-switch-draft.json#/components/forms-switch-draft"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-switch-draft.json#/components/forms-switch-draft"
+      }
+    },
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "name": "TabsList",
+      "description": "The row of tabs. Scrolls horizontally when it doesn't fit.",
+      "docgen": {
+        "$ref": "../services/core/docgen/navigation-tabs.json#/components/navigation-tabs"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/navigation-tabs.json#/components/navigation-tabs"
+      }
+    },
+    "content-tag": {
+      "id": "content-tag",
+      "name": "Tag",
+      "description": "Marketing tag placed on top of an offer or plan card (\"Limited offer\", \"Current plan\"…). Not for statuses: use `Label`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/content-tag.json#/components/content-tag"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/content-tag.json#/components/content-tag"
+      }
+    },
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "name": "Textarea",
+      "description": "Multi-line text field for messages, comments and feedback. For one line use `Input`.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-textarea.json#/components/forms-textarea"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-textarea.json#/components/forms-textarea"
+      }
+    },
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "description": "The toast box itself. Most apps don't render this directly: put one `<Toaster />` at the\napp root and call `toast({ status, title, body })`. Use `<Toast>` for static previews.",
+      "docgen": {
+        "$ref": "../services/core/docgen/feedback-toast.json#/components/feedback-toast"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/feedback-toast.json#/components/feedback-toast"
+      }
+    },
+    "forms-toggle": {
+      "id": "forms-toggle",
+      "name": "Toggle",
+      "description": "Segmented choice between 2–3 options that switches a view or setting immediately.",
+      "docgen": {
+        "$ref": "../services/core/docgen/forms-toggle.json#/components/forms-toggle"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/forms-toggle.json#/components/forms-toggle"
+      }
+    },
+    "foundations": {
+      "id": "foundations",
+      "name": "Foundations",
+      "docgen": {
+        "$ref": "../services/core/docgen/foundations.json#/components/foundations"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/foundations.json#/components/foundations"
+      }
+    },
+    "patterns-login": {
+      "id": "patterns-login",
+      "name": "Login",
+      "docgen": {
+        "$ref": "../services/core/docgen/patterns-login.json#/components/patterns-login"
+      },
+      "stories": {
+        "$ref": "../services/core/story-docs/patterns-login.json#/components/patterns-login"
+      }
+    }
+  },
+  "meta": {
+    "docgen": "react-component-meta",
+    "durationMs": 0
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "components": {
+    "feedback-progress-bar": {
+      "id": "feedback-progress-bar",
+      "path": "./src/components/progress-bar/progress-bar.stories.tsx",
+      "name": "ProgressBar",
+      "description": "Shows how far along something is. Use **linear** for a percentage (upload, data used),\n**stepper** for a multi-step flow (checkout step 2 of 4). For \"busy, unknown time\" use `Spinner`.\nGive it an `aria-label` (e.g. \"Checkout progress\").",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "ProgressBar",
+        "exportName": "ProgressBar",
+        "filePath": "src/components/progress-bar/progress-bar.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"linear\" | \"stepper\"",
+              "value": [
+                {
+                  "value": "\"linear\""
+                },
+                {
+                  "value": "\"stepper\""
+                }
+              ]
+            },
+            "description": "Linear bar or step dots (Figma: `Type`).",
+            "defaultValue": {
+              "value": "\"linear\""
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/progress-bar/progress-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/progress-bar/progress-bar.tsx"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Linear: percent 0–100. Stepper: current step (1…steps). Replaces Figma's \"Show N%\" layers.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/progress-bar/progress-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/progress-bar/progress-bar.tsx"
+              }
+            ]
+          },
+          "steps": {
+            "name": "steps",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Stepper only: number of steps (Figma: `# Steps` 2–5; any number works).",
+            "defaultValue": {
+              "value": "3"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/progress-bar/progress-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/progress-bar/progress-bar.tsx"
+              }
+            ]
+          },
+          "stepLabel": {
+            "name": "stepLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Stepper only: the word before the number (Figma: `Show Step Label` + \"Step\" text). Pass \"\" to hide.",
+            "defaultValue": {
+              "value": "\"Step\""
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/progress-bar/progress-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/progress-bar/progress-bar.tsx"
+              }
+            ]
+          },
+          "showStepCount": {
+            "name": "showStepCount",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Stepper only: show \"Step N\" / the counts (Figma: `Show Step Count`).",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ProgressBarProps",
+              "fileName": "src/components/progress-bar/progress-bar.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ProgressBarProps",
+                "fileName": "src/components/progress-bar/progress-bar.tsx"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PrimitivePropsWithRef",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+              }
+            ]
+          },
+          "getValueLabel": {
+            "name": "getValueLabel",
+            "required": false,
+            "type": {
+              "name": "(value: number, max: number) => string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ProgressProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-progress/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "ProgressProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-progress/dist/index.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Linear bar or step dots (Figma: `Type`).",
+          "type": {
+            "required": false,
+            "raw": "\"linear\" | \"stepper\"",
+            "name": "enum",
+            "value": [
+              "linear",
+              "stepper"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"linear\" | \"stepper\""
+            },
+            "defaultValue": {
+              "summary": "\"linear\""
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "Linear: percent 0–100. Stepper: current step (1…steps). Replaces Figma's \"Show N%\" layers.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "steps": {
+          "name": "steps",
+          "description": "Stepper only: number of steps (Figma: `# Steps` 2–5; any number works).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "3"
+            }
+          }
+        },
+        "stepLabel": {
+          "name": "stepLabel",
+          "description": "Stepper only: the word before the number (Figma: `Show Step Label` + \"Step\" text). Pass \"\" to hide.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Step\""
+            }
+          }
+        },
+        "showStepCount": {
+          "name": "showStepCount",
+          "description": "Stepper only: show \"Step N\" / the counts (Figma: `Show Step Count`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "getValueLabel": {
+          "name": "getValueLabel",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: number, max: number) => string"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: number, max: number) => string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "components": {
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "name": "Dropdown",
+      "path": "./src/components/dropdown/dropdown.stories.tsx",
+      "import": "import { BookmarkSimple, Cube, DeviceMobile, WifiHigh } from '@phosphor-icons/react';\nimport { Dropdown, DropdownGroup, DropdownItem, DropdownLabel } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-dropdown--empty": {
+          "id": "forms-dropdown--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Dropdown label=\"Plan\" placeholder=\"Choose a plan\" hint=\"Hint text\">\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>\n  </Dropdown>\n);",
+          "template": [
+            "const Empty = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Plan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Choose a plan\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"Hint text\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        },
+        "forms-dropdown--populated": {
+          "id": "forms-dropdown--populated",
+          "name": "Populated",
+          "snippet": "const Populated = () => (\n  <Dropdown\n    label=\"Plan\"\n    placeholder=\"Choose a plan\"\n    hint=\"Hint text\"\n    defaultValue=\"home\"\n    leadingIcon={<Cube />}\n  >\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>\n  </Dropdown>\n);",
+          "template": [
+            "const Populated = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"home\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": "\n    leadingIcon={<Cube />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "leadingIcon",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        },
+        "forms-dropdown--open": {
+          "id": "forms-dropdown--open",
+          "name": "Open",
+          "snippet": "const Open = () => (\n  <Dropdown\n    label=\"Plan\"\n    placeholder=\"Choose a plan\"\n    hint=\"Hint text\"\n    defaultValue=\"home\"\n    defaultOpen\n  >\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>\n  </Dropdown>\n);",
+          "template": [
+            "const Open = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"home\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultOpen",
+              "text": "\n    defaultOpen",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "defaultOpen",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        },
+        "forms-dropdown--error": {
+          "id": "forms-dropdown--error",
+          "name": "Error",
+          "snippet": "const Error = () => (\n  <Dropdown\n    label=\"Plan\"\n    placeholder=\"Choose a plan\"\n    hint=\"Choose a plan to continue\"\n    status=\"error\"\n  >\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>\n  </Dropdown>\n);",
+          "template": [
+            "const Error = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Choose a plan to continue\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "status",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        },
+        "forms-dropdown--disabled": {
+          "id": "forms-dropdown--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Dropdown\n    label=\"Plan\"\n    placeholder=\"Choose a plan\"\n    hint=\"Hint text\"\n    defaultValue=\"home\"\n    disabled\n  >\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>\n  </Dropdown>\n);",
+          "template": [
+            "const Disabled = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Choose a plan\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"home\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "disabled",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <DropdownGroup>\n      <DropdownLabel>Plans</DropdownLabel>\n      <DropdownItem value=\"mobile\" icon={<DeviceMobile />} description=\"Calls, SMS and data\">\n        Mobile\n      </DropdownItem>\n      <DropdownItem value=\"home\" icon={<WifiHigh />} description=\"Fibre and 5G\">\n        Home internet\n      </DropdownItem>\n      <DropdownItem value=\"bundle\" icon={<BookmarkSimple />} description=\"Save with both\">\n        Bundle\n      </DropdownItem>\n    </DropdownGroup>",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        },
+        "forms-dropdown--simple": {
+          "id": "forms-dropdown--simple",
+          "name": "Simple items",
+          "snippet": "const Simple = () => (\n  <Dropdown label=\"Country\" placeholder=\"Select country\" hint=\"Hint text\">\n    <>\n      <DropdownItem value=\"qa\">Qatar</DropdownItem>\n      <DropdownItem value=\"kw\">Kuwait</DropdownItem>\n      <DropdownItem value=\"om\">Oman</DropdownItem>\n    </>\n  </Dropdown>\n);",
+          "template": [
+            "const Simple = () => (\n  <Dropdown",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Country\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Select country\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"Hint text\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <DropdownItem value=\"qa\">Qatar</DropdownItem>\n      <DropdownItem value=\"kw\">Kuwait</DropdownItem>\n      <DropdownItem value=\"om\">Oman</DropdownItem>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Dropdown>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

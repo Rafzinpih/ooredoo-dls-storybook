@@ -1,0 +1,406 @@
+{
+  "components": {
+    "actions-button": {
+      "id": "actions-button",
+      "path": "./src/components/button/button.stories.tsx",
+      "name": "Button",
+      "description": "Ooredoo button for actions. Use **primary** for the one main action on a screen,\n**secondary** for other actions next to it, **tertiary** for low-emphasis actions.\nFor navigation to another page, prefer a Link (or `asChild` with an `<a>`).",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Button",
+        "exportName": "Button",
+        "filePath": "src/components/button/button.tsx",
+        "props": {
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Button text (Figma: `Label`). For icon-only buttons, use `icon` + `aria-label` instead.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"primary\" | \"secondary\" | \"tertiary\"",
+              "value": [
+                {
+                  "value": "\"primary\""
+                },
+                {
+                  "value": "\"secondary\""
+                },
+                {
+                  "value": "\"tertiary\""
+                }
+              ]
+            },
+            "description": "Visual style (Figma: `Type`).",
+            "defaultValue": {
+              "value": "\"primary\""
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"large\" | \"medium\" | \"small\"",
+              "value": [
+                {
+                  "value": "\"large\""
+                },
+                {
+                  "value": "\"medium\""
+                },
+                {
+                  "value": "\"small\""
+                }
+              ]
+            },
+            "description": "Size (Figma: `Size`).",
+            "defaultValue": {
+              "value": "\"large\""
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "iconOnly": {
+            "name": "iconOnly",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Square icon-only button (Figma: `Icon only=True`). Needs `icon` and an `aria-label`.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The icon of an icon-only button (Figma: `Icon`). A Phosphor icon, e.g. `<ArrowRight />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "leadingIcon": {
+            "name": "leadingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon before the label (Figma: `Show Leading Icon` + `Leading Icon`). Mirrors automatically in RTL only if you add `className=\"rtl:-scale-x-100\"` to directional icons.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "trailingIcon": {
+            "name": "trailingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon after the label (Figma: `Show Trailing Icon` + `Trailing Icon`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "badge": {
+            "name": "badge",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Small counter in the top corner (Figma: `Show Badge` + `Badge`). Pass a number/short text or a `<Badge>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "loading": {
+            "name": "loading",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows a spinner and blocks clicks (Figma: `State=Loading`). The label stays (hidden) so the width doesn't jump.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Render your own element (e.g. a router `<a>`) with button styling. Icons, badge and loading aren't added in this mode.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ButtonProps",
+              "fileName": "src/components/button/button.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ButtonProps",
+                "fileName": "src/components/button/button.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "children": {
+          "name": "children",
+          "description": "Button text (Figma: `Label`). For icon-only buttons, use `icon` + `aria-label` instead.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Visual style (Figma: `Type`).",
+          "type": {
+            "required": false,
+            "raw": "\"primary\" | \"secondary\" | \"tertiary\"",
+            "name": "enum",
+            "value": [
+              "primary",
+              "secondary",
+              "tertiary"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"primary\" | \"secondary\" | \"tertiary\""
+            },
+            "defaultValue": {
+              "summary": "\"primary\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Size (Figma: `Size`).",
+          "type": {
+            "required": false,
+            "raw": "\"large\" | \"medium\" | \"small\"",
+            "name": "enum",
+            "value": [
+              "large",
+              "medium",
+              "small"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"large\" | \"medium\" | \"small\""
+            },
+            "defaultValue": {
+              "summary": "\"large\""
+            }
+          }
+        },
+        "iconOnly": {
+          "name": "iconOnly",
+          "description": "Square icon-only button (Figma: `Icon only=True`). Needs `icon` and an `aria-label`.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "The icon of an icon-only button (Figma: `Icon`). A Phosphor icon, e.g. `<ArrowRight />`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "leadingIcon": {
+          "name": "leadingIcon",
+          "description": "Icon before the label (Figma: `Show Leading Icon` + `Leading Icon`). Mirrors automatically in RTL only if you add `className=\"rtl:-scale-x-100\"` to directional icons.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "trailingIcon": {
+          "name": "trailingIcon",
+          "description": "Icon after the label (Figma: `Show Trailing Icon` + `Trailing Icon`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "badge": {
+          "name": "badge",
+          "description": "Small counter in the top corner (Figma: `Show Badge` + `Badge`). Pass a number/short text or a `<Badge>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "loading": {
+          "name": "loading",
+          "description": "Shows a spinner and blocks clicks (Figma: `State=Loading`). The label stays (hidden) so the width doesn't jump.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "Render your own element (e.g. a router `<a>`) with button styling. Icons, badge and loading aren't added in this mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "components": {
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "name": "Toast",
+      "path": "./src/components/toast/toast.stories.tsx",
+      "import": "import { Button, Toast, Toaster } from '@ooredoo/dls-react';",
+      "stories": {
+        "feedback-toast--neutral": {
+          "id": "feedback-toast--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => (\n  <Toast status=\"neutral\" title=\"This is a title\" dismissible={false}>\n    This is a message\n  </Toast>\n);",
+          "template": [
+            "const Neutral = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissible",
+              "text": " dismissible={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "dismissible",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--negative": {
+          "id": "feedback-toast--negative",
+          "name": "Negative",
+          "snippet": "const Negative = () => (\n  <Toast status=\"negative\" title=\"This is a title\" dismissible={false}>\n    This is a message\n  </Toast>\n);",
+          "template": [
+            "const Negative = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"negative\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissible",
+              "text": " dismissible={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "dismissible",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--positive": {
+          "id": "feedback-toast--positive",
+          "name": "Positive",
+          "snippet": "const Positive = () => (\n  <Toast status=\"positive\" title=\"This is a title\" dismissible={false}>\n    This is a message\n  </Toast>\n);",
+          "template": [
+            "const Positive = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"positive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissible",
+              "text": " dismissible={false}",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "dismissible",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--dismissible": {
+          "id": "feedback-toast--dismissible",
+          "name": "Dismissible",
+          "snippet": "const Dismissible = () => (\n  <Toast status=\"neutral\" title=\"This is a title\" dismissible>\n    This is a message\n  </Toast>\n);",
+          "template": [
+            "const Dismissible = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissible",
+              "text": " dismissible",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "dismissible",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        },
+        "feedback-toast--all-variants": {
+          "id": "feedback-toast--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {([\"neutral\", \"negative\", \"positive\"] as const).map((status) => (\n      <div key={status} className=\"grid grid-cols-[repeat(3,20.4375rem)] gap-m\">\n        {STATES.map((s) => (\n          <Toast\n            key={s}\n            status={status}\n            title=\"This is a title\"\n            data-hover={s === \"hover\" || undefined}\n            data-focus={s === \"focus\" || undefined}\n          >\n            This is a message\n          </Toast>\n        ))}\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {([\"neutral\", \"negative\", \"positive\"] as const).map((status) => (\n      <div key={status} className=\"grid grid-cols-[repeat(3,20.4375rem)] gap-m\">\n        {STATES.map((s) => (\n          <Toast\n            key={s}\n            status={status}\n            title=\"This is a title\"\n            data-hover={s === \"hover\" || undefined}\n            data-focus={s === \"focus\" || undefined}\n          >\n            This is a message\n          </Toast>\n        ))}\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Same grid as Figma: Neutral / Negative / Positive × Resting · Hover · Focus (hover and focus forced)."
+        },
+        "feedback-toast--live": {
+          "id": "feedback-toast--live",
+          "name": "Live",
+          "snippet": "const Live = () => (\n  <div className=\"flex gap-s\">\n    <Toaster />\n    <Button variant=\"secondary\" onClick={() => toast({ title: \"Saved\", body: \"Your changes are saved.\" })}>\n      Neutral\n    </Button>\n    <Button\n      variant=\"secondary\"\n      onClick={() =>\n        toast({\n          status: \"positive\",\n          title: \"Payment received\",\n          body: \"Your bill is paid.\",\n          dismissible: true,\n        })\n      }\n    >\n      Positive\n    </Button>\n    <Button\n      variant=\"secondary\"\n      onClick={() =>\n        toast({\n          status: \"negative\",\n          title: \"Payment failed\",\n          body: \"Please try another card.\",\n          dismissible: true,\n        })\n      }\n    >\n      Negative\n    </Button>\n  </div>\n);",
+          "template": [
+            "const Live = () => (\n  <div className=\"flex gap-s\">\n    <Toaster />\n    <Button variant=\"secondary\" onClick={() => toast({ title: \"Saved\", body: \"Your changes are saved.\" })}>\n      Neutral\n    </Button>\n    <Button\n      variant=\"secondary\"\n      onClick={() =>\n        toast({\n          status: \"positive\",\n          title: \"Payment received\",\n          body: \"Your bill is paid.\",\n          dismissible: true,\n        })\n      }\n    >\n      Positive\n    </Button>\n    <Button\n      variant=\"secondary\"\n      onClick={() =>\n        toast({\n          status: \"negative\",\n          title: \"Payment failed\",\n          body: \"Please try another card.\",\n          dismissible: true,\n        })\n      }\n    >\n      Negative\n    </Button>\n  </div>\n);"
+          ],
+          "description": "Real toasts: press a button."
+        },
+        "feedback-toast--arabic": {
+          "id": "feedback-toast--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <Toast status=\"positive\" title=\"تم الدفع\" dismissible>\n    تم دفع فاتورتك بنجاح\n  </Toast>\n);",
+          "template": [
+            "const Arabic = () => (\n  <Toast",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"positive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"تم الدفع\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "dismissible",
+              "text": " dismissible",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "dismissible",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    تم دفع فاتورتك بنجاح",
+              "space": "\n    "
+            },
+            "\n  </Toast>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

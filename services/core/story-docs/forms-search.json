@@ -1,0 +1,142 @@
+{
+  "components": {
+    "forms-search": {
+      "id": "forms-search",
+      "name": "Search",
+      "path": "./src/components/search/search.stories.tsx",
+      "import": "import { Search } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-search--empty": {
+          "id": "forms-search--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => <Search placeholder=\"Search by topic or keyword\" />;",
+          "template": [
+            "const Empty = () => <Search",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search by topic or keyword\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />;"
+          ]
+        },
+        "forms-search--populated": {
+          "id": "forms-search--populated",
+          "name": "Populated",
+          "snippet": "const Populated = () => (\n  <Search placeholder=\"Search by topic or keyword\" defaultValue=\"eSIM\" />\n);",
+          "template": [
+            "const Populated = () => (\n  <Search",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search by topic or keyword\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"eSIM\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "defaultValue"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-search--second-level": {
+          "id": "forms-search--second-level",
+          "name": "Second level",
+          "snippet": "const SecondLevel = () => (\n  <Search placeholder=\"Search by topic or keyword\" view=\"second-level\" />\n);",
+          "template": [
+            "const SecondLevel = () => (\n  <Search",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search by topic or keyword\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "view",
+              "text": " view=\"second-level\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "view"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-search--disabled": {
+          "id": "forms-search--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Search placeholder=\"Search by topic or keyword\" disabled />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Search",
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Search by topic or keyword\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "placeholder",
+                "disabled"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-search--all-states": {
+          "id": "forms-search--all-states",
+          "name": "All states (Figma grid)",
+          "snippet": "const AllStates = (args) => (\n  <div className=\"flex flex-col gap-s\">\n    {([\"default\", \"hover\", \"focus\", \"disabled\"] as const).map((s) => (\n      <div\n        key={s}\n        ref={(el) => {\n          const box = el?.querySelector(\"[data-slot=search]\");\n          if (box && s === \"hover\") box.setAttribute(\"data-hover\", \"\");\n          if (box && s === \"focus\") box.setAttribute(\"data-focus\", \"\");\n        }}\n      >\n        <Search\n          {...args}\n          aria-label={s}\n          disabled={s === \"disabled\"}\n          defaultValue={s === \"focus\" ? \"Input text\" : undefined}\n        />\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllStates = (args) => (\n  <div className=\"flex flex-col gap-s\">\n    {([\"default\", \"hover\", \"focus\", \"disabled\"] as const).map((s) => (\n      <div\n        key={s}\n        ref={(el) => {\n          const box = el?.querySelector(\"[data-slot=search]\");\n          if (box && s === \"hover\") box.setAttribute(\"data-hover\", \"\");\n          if (box && s === \"focus\") box.setAttribute(\"data-focus\", \"\");\n        }}\n      >\n        <Search\n          {...args}\n          aria-label={s}\n          disabled={s === \"disabled\"}\n          defaultValue={s === \"focus\" ? \"Input text\" : undefined}\n        />\n      </div>\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

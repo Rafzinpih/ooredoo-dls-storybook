@@ -1,0 +1,116 @@
+{
+  "components": {
+    "content-tag": {
+      "id": "content-tag",
+      "path": "./src/components/tag/tag.stories.tsx",
+      "name": "Tag",
+      "description": "Marketing tag placed on top of an offer or plan card (\"Limited offer\", \"Current plan\"…). Not for statuses: use `Label`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Tag",
+        "exportName": "Tag",
+        "filePath": "src/components/tag/tag.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"limited-offer\" | \"bonus-offer\" | \"for-you\" | \"make-your-own-plan\" | \"current-plan\"",
+              "value": [
+                {
+                  "value": "\"limited-offer\""
+                },
+                {
+                  "value": "\"bonus-offer\""
+                },
+                {
+                  "value": "\"for-you\""
+                },
+                {
+                  "value": "\"make-your-own-plan\""
+                },
+                {
+                  "value": "\"current-plan\""
+                }
+              ]
+            },
+            "description": "Figma `Type`: `limited-offer` (green), `bonus-offer` (red), `for-you` (blue gradient),\n`make-your-own-plan` (yellow), `current-plan` (blue).",
+            "defaultValue": {
+              "value": "\"limited-offer\""
+            },
+            "parent": {
+              "name": "TagProps",
+              "fileName": "src/components/tag/tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TagProps",
+                "fileName": "src/components/tag/tag.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The tag text, e.g. \"Limited offer\". Figma's text isn't a property, so pass it (translated) yourself.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TagProps",
+              "fileName": "src/components/tag/tag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TagProps",
+                "fileName": "src/components/tag/tag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Figma `Type`: `limited-offer` (green), `bonus-offer` (red), `for-you` (blue gradient),\n`make-your-own-plan` (yellow), `current-plan` (blue).",
+          "type": {
+            "required": false,
+            "raw": "\"limited-offer\" | \"bonus-offer\" | \"for-you\" | \"make-your-own-plan\" | \"current-plan\"",
+            "name": "enum",
+            "value": [
+              "limited-offer",
+              "bonus-offer",
+              "for-you",
+              "make-your-own-plan",
+              "current-plan"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"limited-offer\" | \"bonus-offer\" | \"for-you\" | \"make-your-own-plan\" | \"current-plan\""
+            },
+            "defaultValue": {
+              "summary": "\"limited-offer\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The tag text, e.g. \"Limited offer\". Figma's text isn't a property, so pass it (translated) yourself.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

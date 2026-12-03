@@ -1,0 +1,388 @@
+{
+  "components": {
+    "content-card": {
+      "id": "content-card",
+      "path": "./src/components/card/card.stories.tsx",
+      "name": "Card",
+      "description": "A card that links to another page. Use it for entry points like \"My plan\", \"Bills\", \"Roaming\".\nDon't use it for content that isn't a link — use a plain container instead.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Card",
+        "exportName": "Card",
+        "filePath": "src/components/card/card.tsx",
+        "props": {
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"vertical\" | \"horizontal\"",
+              "value": [
+                {
+                  "value": "\"vertical\""
+                },
+                {
+                  "value": "\"horizontal\""
+                }
+              ]
+            },
+            "description": "Figma: `Orientation`.",
+            "defaultValue": {
+              "value": "\"vertical\""
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"large\" | \"medium\"",
+              "value": [
+                {
+                  "value": "\"large\""
+                },
+                {
+                  "value": "\"medium\""
+                }
+              ]
+            },
+            "description": "Figma: `Size`.",
+            "defaultValue": {
+              "value": "\"large\""
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "icon": {
+            "name": "icon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon graphic (Figma `Version=Icon` + `Show Icon`). A 48 px Phosphor icon.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "avatar": {
+            "name": "avatar",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Avatar graphic with an optional link under it (Figma `Version=Avatar` + `Show Avatar`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "image": {
+            "name": "image",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Full-bleed image (Figma `Version=Image` + `Show Image`). Pass an `<img>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "subtitle": {
+            "name": "subtitle",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Small line above the title (Figma: `Show Legend`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The card title (Figma: `Show Title`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "showArrow": {
+            "name": "showArrow",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Show the red arrow at the end (Figma: `Show Arrow`).",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Not clickable, 60 % opacity (Figma: `State=Disabled`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Render your router link instead of `<a>`. Its children are replaced by the card layout.",
+            "defaultValue": null,
+            "parent": {
+              "name": "CardProps",
+              "fileName": "src/components/card/card.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CardProps",
+                "fileName": "src/components/card/card.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "orientation": {
+          "name": "orientation",
+          "description": "Figma: `Orientation`.",
+          "type": {
+            "required": false,
+            "raw": "\"vertical\" | \"horizontal\"",
+            "name": "enum",
+            "value": [
+              "vertical",
+              "horizontal"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"vertical\" | \"horizontal\""
+            },
+            "defaultValue": {
+              "summary": "\"vertical\""
+            }
+          }
+        },
+        "size": {
+          "name": "size",
+          "description": "Figma: `Size`.",
+          "type": {
+            "required": false,
+            "raw": "\"large\" | \"medium\"",
+            "name": "enum",
+            "value": [
+              "large",
+              "medium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"large\" | \"medium\""
+            },
+            "defaultValue": {
+              "summary": "\"large\""
+            }
+          }
+        },
+        "icon": {
+          "name": "icon",
+          "description": "Icon graphic (Figma `Version=Icon` + `Show Icon`). A 48 px Phosphor icon.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "avatar": {
+          "name": "avatar",
+          "description": "Avatar graphic with an optional link under it (Figma `Version=Avatar` + `Show Avatar`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "image": {
+          "name": "image",
+          "description": "Full-bleed image (Figma `Version=Image` + `Show Image`). Pass an `<img>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "subtitle": {
+          "name": "subtitle",
+          "description": "Small line above the title (Figma: `Show Legend`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "The card title (Figma: `Show Title`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "showArrow": {
+          "name": "showArrow",
+          "description": "Show the red arrow at the end (Figma: `Show Arrow`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Not clickable, 60 % opacity (Figma: `State=Disabled`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "Render your router link instead of `<a>`. Its children are replaced by the card layout.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

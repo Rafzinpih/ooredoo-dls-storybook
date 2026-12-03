@@ -1,0 +1,29 @@
+{
+  "components": {
+    "forms-radiogroup": {
+      "id": "forms-radiogroup",
+      "name": "RadioGroup",
+      "path": "./src/components/radio-group/radio-group.stories.tsx",
+      "import": "import { RadioGroup, RadioGroupItem } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-radiogroup--default": {
+          "id": "forms-radiogroup--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <RadioGroup defaultValue=\"monthly\" aria-label=\"Billing\">\n    <RadioGroupItem value=\"monthly\" label=\"Monthly\" />\n    <RadioGroupItem value=\"yearly\" label=\"Yearly\" />\n    <RadioGroupItem value=\"prepaid\" label=\"Prepaid\" disabled />\n  </RadioGroup>\n);",
+          "template": [
+            "const Default = () => (\n  <RadioGroup defaultValue=\"monthly\" aria-label=\"Billing\">\n    <RadioGroupItem value=\"monthly\" label=\"Monthly\" />\n    <RadioGroupItem value=\"yearly\" label=\"Yearly\" />\n    <RadioGroupItem value=\"prepaid\" label=\"Prepaid\" disabled />\n  </RadioGroup>\n);"
+          ]
+        },
+        "forms-radiogroup--all-states": {
+          "id": "forms-radiogroup--all-states",
+          "name": "All states (Figma grid)",
+          "snippet": "const AllStates = () => (\n  <div className=\"grid gap-m\">\n    {([\"\", \"on\"] as const).map((v) => (\n      <RadioGroup key={v} defaultValue={v} aria-label=\"states\" className=\"grid-cols-4 gap-m\">\n        {STATES.map((s) => (\n          <RadioGroupItem\n            key={s}\n            value={v === \"on\" ? \"on\" : s}\n            aria-label={s}\n            disabled={s === \"disabled\"}\n            data-hover={s === \"hover\" || undefined}\n            data-focus={s === \"focus\" || undefined}\n          />\n        ))}\n      </RadioGroup>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllStates = () => (\n  <div className=\"grid gap-m\">\n    {([\"\", \"on\"] as const).map((v) => (\n      <RadioGroup key={v} defaultValue={v} aria-label=\"states\" className=\"grid-cols-4 gap-m\">\n        {STATES.map((s) => (\n          <RadioGroupItem\n            key={s}\n            value={v === \"on\" ? \"on\" : s}\n            aria-label={s}\n            disabled={s === \"disabled\"}\n            data-hover={s === \"hover\" || undefined}\n            data-focus={s === \"focus\" || undefined}\n          />\n        ))}\n      </RadioGroup>\n    ))}\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

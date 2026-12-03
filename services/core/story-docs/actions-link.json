@@ -1,0 +1,189 @@
+{
+  "components": {
+    "actions-link": {
+      "id": "actions-link",
+      "name": "Link",
+      "path": "./src/components/link/link.stories.tsx",
+      "import": "import { CaretRight, Plus } from '@phosphor-icons/react';\nimport { Link } from '@ooredoo/dls-react';",
+      "stories": {
+        "actions-link--floating": {
+          "id": "actions-link--floating",
+          "name": "Floating",
+          "snippet": "const Floating = () => <Link href=\"#\" variant=\"floating\">Link</Link>;",
+          "template": [
+            "const Floating = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"floating\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Link"
+            },
+            "</Link>;"
+          ]
+        },
+        "actions-link--with-icons": {
+          "id": "actions-link--with-icons",
+          "name": "With icons",
+          "snippet": "const WithIcons = () => (\n  <Link\n    href=\"#\"\n    variant=\"floating\"\n    leadingIcon={<Plus />}\n    trailingIcon={<CaretRight className=\"rtl:-scale-x-100\" />}\n  >\n    Link\n  </Link>\n);",
+          "template": [
+            "const WithIcons = () => (\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"floating\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": "\n    leadingIcon={<Plus />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trailingIcon",
+              "text": "\n    trailingIcon={<CaretRight className=\"rtl:-scale-x-100\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "leadingIcon",
+                "trailingIcon",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Link",
+              "space": "\n    "
+            },
+            "\n  </Link>\n);"
+          ]
+        },
+        "actions-link--inline": {
+          "id": "actions-link--inline",
+          "name": "Inline",
+          "snippet": "const Inline = () => <p className=\"text-b2\">\n  Body{\" \"}\n  <Link\n    href=\"#\"\n    variant=\"inline\"\n    trailingIcon={<CaretRight className=\"rtl:-scale-x-100\" />}\n  >\n    link\n  </Link>\n</p>;",
+          "template": [
+            "const Inline = () => <p className=\"text-b2\">\n  Body{\" \"}\n  <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": "\n    href=\"#\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "trailingIcon",
+                "href",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n    variant=\"inline\"\n    trailingIcon={<CaretRight className=\"rtl:-scale-x-100\" />}\n  >\n    link\n  </Link>\n</p>;"
+          ]
+        },
+        "actions-link--disabled": {
+          "id": "actions-link--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <Link href=\"#\" variant=\"floating\" disabled>Link</Link>;",
+          "template": [
+            "const Disabled = () => <Link",
+            {
+              "kind": "attr",
+              "arg": "href",
+              "text": " href=\"#\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"floating\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "href",
+                "variant",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Link"
+            },
+            "</Link>;"
+          ]
+        },
+        "actions-link--all-variants": {
+          "id": "actions-link--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    <div className=\"grid grid-cols-[8rem_repeat(5,8rem)] gap-s text-lg2 text-muted-foreground\">\n      <span />\n      {STATES.map((s) => (\n        <span key={s} className=\"capitalize\">\n          {s}\n        </span>\n      ))}\n    </div>\n    {([\"floating\", \"floating-icons\", \"inline\"] as const).map((row) => (\n      <div key={row} className=\"grid grid-cols-[8rem_repeat(5,8rem)] items-center gap-s\">\n        <span className=\"text-lg2 text-muted-foreground\">{row}</span>\n        {STATES.map((state) => {\n          const link = (\n            <Link\n              href=\"#\"\n              variant={row === \"inline\" ? \"inline\" : \"floating\"}\n              leadingIcon={row === \"floating-icons\" ? <Plus /> : undefined}\n              trailingIcon={row !== \"floating\" ? <CaretRight className=\"rtl:-scale-x-100\" /> : undefined}\n              disabled={state === \"disabled\"}\n              data-hover={state === \"hover\" || undefined}\n              data-active={state === \"active\" || undefined}\n              data-focus={state === \"focus\" || undefined}\n            >\n              {row === \"inline\" ? \"link\" : \"Link\"}\n            </Link>\n          );\n          return (\n            <div key={state}>{row === \"inline\" ? <span className=\"text-b2\">Body {link}</span> : link}</div>\n          );\n        })}\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    <div className=\"grid grid-cols-[8rem_repeat(5,8rem)] gap-s text-lg2 text-muted-foreground\">\n      <span />\n      {STATES.map((s) => (\n        <span key={s} className=\"capitalize\">\n          {s}\n        </span>\n      ))}\n    </div>\n    {([\"floating\", \"floating-icons\", \"inline\"] as const).map((row) => (\n      <div key={row} className=\"grid grid-cols-[8rem_repeat(5,8rem)] items-center gap-s\">\n        <span className=\"text-lg2 text-muted-foreground\">{row}</span>\n        {STATES.map((state) => {\n          const link = (\n            <Link\n              href=\"#\"\n              variant={row === \"inline\" ? \"inline\" : \"floating\"}\n              leadingIcon={row === \"floating-icons\" ? <Plus /> : undefined}\n              trailingIcon={row !== \"floating\" ? <CaretRight className=\"rtl:-scale-x-100\" /> : undefined}\n              disabled={state === \"disabled\"}\n              data-hover={state === \"hover\" || undefined}\n              data-active={state === \"active\" || undefined}\n              data-focus={state === \"focus\" || undefined}\n            >\n              {row === \"inline\" ? \"link\" : \"Link\"}\n            </Link>\n          );\n          return (\n            <div key={state}>{row === \"inline\" ? <span className=\"text-b2\">Body {link}</span> : link}</div>\n          );\n        })}\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Same grid as Figma: Resting · Hover · Active · Focus · Disabled (hover/active/focus forced for comparison)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

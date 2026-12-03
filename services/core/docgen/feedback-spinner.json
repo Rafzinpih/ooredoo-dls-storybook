@@ -1,0 +1,56 @@
+{
+  "components": {
+    "feedback-spinner": {
+      "id": "feedback-spinner",
+      "path": "./src/components/spinner/spinner.stories.tsx",
+      "name": "Spinner",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Spinner",
+        "exportName": "Spinner",
+        "filePath": "src/components/spinner/spinner.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Text for screen readers. Set to \"\" when a parent already announces loading (e.g. Button).",
+            "defaultValue": {
+              "value": "\"Loading\""
+            },
+            "parent": {
+              "name": "SpinnerProps",
+              "fileName": "src/components/spinner/spinner.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SpinnerProps",
+                "fileName": "src/components/spinner/spinner.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Text for screen readers. Set to \"\" when a parent already announces loading (e.g. Button).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Loading\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

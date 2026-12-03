@@ -1,0 +1,186 @@
+{
+  "components": {
+    "navigation-tabs": {
+      "id": "navigation-tabs",
+      "path": "./src/components/tabs/tabs.stories.tsx",
+      "name": "TabsList",
+      "description": "The row of tabs. Scrolls horizontally when it doesn't fit.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "TabsList",
+        "exportName": "TabsList",
+        "filePath": "src/components/tabs/tabs.tsx",
+        "props": {
+          "size": {
+            "name": "size",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"large\" | \"medium\"",
+              "value": [
+                {
+                  "value": "\"large\""
+                },
+                {
+                  "value": "\"medium\""
+                }
+              ]
+            },
+            "description": "Figma: `Size` (Large 52 px / Medium 44 px tall).",
+            "defaultValue": {
+              "value": "\"large\""
+            },
+            "parent": {
+              "name": "TabsListProps",
+              "fileName": "src/components/tabs/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TabsListProps",
+                "fileName": "src/components/tabs/tabs.tsx"
+              }
+            ]
+          },
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"fill\" | \"line\"",
+              "value": [
+                {
+                  "value": "\"fill\""
+                },
+                {
+                  "value": "\"line\""
+                }
+              ]
+            },
+            "description": "Figma: `Show Fill` (default, pill background) or `Show Line` (underline).",
+            "defaultValue": {
+              "value": "\"fill\""
+            },
+            "parent": {
+              "name": "TabsListProps",
+              "fileName": "src/components/tabs/tabs.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TabsListProps",
+                "fileName": "src/components/tabs/tabs.tsx"
+              }
+            ]
+          },
+          "loop": {
+            "name": "loop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "TabsListProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-tabs/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TabsListProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-tabs/dist/index.d.mts"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PrimitivePropsWithRef",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "size": {
+          "name": "size",
+          "description": "Figma: `Size` (Large 52 px / Medium 44 px tall).",
+          "type": {
+            "required": false,
+            "raw": "\"large\" | \"medium\"",
+            "name": "enum",
+            "value": [
+              "large",
+              "medium"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"large\" | \"medium\""
+            },
+            "defaultValue": {
+              "summary": "\"large\""
+            }
+          }
+        },
+        "variant": {
+          "name": "variant",
+          "description": "Figma: `Show Fill` (default, pill background) or `Show Line` (underline).",
+          "type": {
+            "required": false,
+            "raw": "\"fill\" | \"line\"",
+            "name": "enum",
+            "value": [
+              "fill",
+              "line"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"fill\" | \"line\""
+            },
+            "defaultValue": {
+              "summary": "\"fill\""
+            }
+          }
+        },
+        "loop": {
+          "name": "loop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

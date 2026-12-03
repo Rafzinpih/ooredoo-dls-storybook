@@ -1,0 +1,46 @@
+{
+  "components": {
+    "navigation-breadcrumb": {
+      "id": "navigation-breadcrumb",
+      "name": "Breadcrumb",
+      "path": "./src/components/breadcrumb/breadcrumb.stories.tsx",
+      "import": "import {\n  Breadcrumb,\n  BreadcrumbEllipsis,\n  BreadcrumbHome,\n  BreadcrumbItem,\n  BreadcrumbLink,\n  BreadcrumbList,\n  BreadcrumbPage,\n  BreadcrumbSeparator,\n} from '@ooredoo/dls-react';",
+      "stories": {
+        "navigation-breadcrumb--default": {
+          "id": "navigation-breadcrumb--default",
+          "name": "Default",
+          "snippet": "const Default = () => (\n  <Breadcrumb>\n    <BreadcrumbList>\n      <BreadcrumbItem>\n        <BreadcrumbHome href=\"#\" />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">Personal</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">Mobile plans</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbPage>Shahry</BreadcrumbPage>\n      </BreadcrumbItem>\n    </BreadcrumbList>\n  </Breadcrumb>\n);",
+          "template": [
+            "const Default = () => (\n  <Breadcrumb>\n    <BreadcrumbList>\n      <BreadcrumbItem>\n        <BreadcrumbHome href=\"#\" />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">Personal</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">Mobile plans</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbPage>Shahry</BreadcrumbPage>\n      </BreadcrumbItem>\n    </BreadcrumbList>\n  </Breadcrumb>\n);"
+          ]
+        },
+        "navigation-breadcrumb--truncated": {
+          "id": "navigation-breadcrumb--truncated",
+          "name": "Truncated",
+          "snippet": "const Truncated = () => (\n  <Breadcrumb>\n    <BreadcrumbList>\n      <BreadcrumbItem>\n        <BreadcrumbHome href=\"#\" />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbEllipsis />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">Previous</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbPage>Current</BreadcrumbPage>\n      </BreadcrumbItem>\n    </BreadcrumbList>\n  </Breadcrumb>\n);",
+          "template": [
+            "const Truncated = () => (\n  <Breadcrumb>\n    <BreadcrumbList>\n      <BreadcrumbItem>\n        <BreadcrumbHome href=\"#\" />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbEllipsis />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">Previous</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbPage>Current</BreadcrumbPage>\n      </BreadcrumbItem>\n    </BreadcrumbList>\n  </Breadcrumb>\n);"
+          ]
+        },
+        "navigation-breadcrumb--all-variants": {
+          "id": "navigation-breadcrumb--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {([\"text\", \"truncated\", \"home\"] as const).map((kind) => (\n      <ol key={kind} className=\"grid grid-cols-[6rem_repeat(5,6rem)] items-center gap-s text-link4\">\n        <li className=\"text-lg2 text-muted-foreground\">{kind}</li>\n        {STATES.map((state) => {\n          const p = {\n            href: \"#\",\n            disabled: state === \"disabled\",\n            \"data-hover\": state === \"hover\" || undefined,\n            \"data-focus\": state === \"focus\" || undefined,\n          };\n          return (\n            <BreadcrumbItem key={state} className=\"gap-0.5\">\n              {kind === \"home\" ? (\n                <BreadcrumbHome {...p} />\n              ) : (\n                <BreadcrumbLink {...p}>{kind === \"truncated\" ? \"...\" : \"Previous\"}</BreadcrumbLink>\n              )}\n              <BreadcrumbSeparator />\n            </BreadcrumbItem>\n          );\n        })}\n        <BreadcrumbItem>\n          <BreadcrumbPage>\n            {kind === \"home\" ? \"Home\" : kind === \"truncated\" ? \"...\" : \"Current\"}\n          </BreadcrumbPage>\n        </BreadcrumbItem>\n      </ol>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    {([\"text\", \"truncated\", \"home\"] as const).map((kind) => (\n      <ol key={kind} className=\"grid grid-cols-[6rem_repeat(5,6rem)] items-center gap-s text-link4\">\n        <li className=\"text-lg2 text-muted-foreground\">{kind}</li>\n        {STATES.map((state) => {\n          const p = {\n            href: \"#\",\n            disabled: state === \"disabled\",\n            \"data-hover\": state === \"hover\" || undefined,\n            \"data-focus\": state === \"focus\" || undefined,\n          };\n          return (\n            <BreadcrumbItem key={state} className=\"gap-0.5\">\n              {kind === \"home\" ? (\n                <BreadcrumbHome {...p} />\n              ) : (\n                <BreadcrumbLink {...p}>{kind === \"truncated\" ? \"...\" : \"Previous\"}</BreadcrumbLink>\n              )}\n              <BreadcrumbSeparator />\n            </BreadcrumbItem>\n          );\n        })}\n        <BreadcrumbItem>\n          <BreadcrumbPage>\n            {kind === \"home\" ? \"Home\" : kind === \"truncated\" ? \"...\" : \"Current\"}\n          </BreadcrumbPage>\n        </BreadcrumbItem>\n      </ol>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Crumb grid like Figma: Resting · Hover · Focus · Disabled · Active (current)."
+        },
+        "navigation-breadcrumb--arabic": {
+          "id": "navigation-breadcrumb--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <Breadcrumb>\n    <BreadcrumbList>\n      <BreadcrumbItem>\n        <BreadcrumbHome href=\"#\" label=\"الرئيسية\" />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">السابق</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbPage>الحالي</BreadcrumbPage>\n      </BreadcrumbItem>\n    </BreadcrumbList>\n  </Breadcrumb>\n);",
+          "template": [
+            "const Arabic = () => (\n  <Breadcrumb>\n    <BreadcrumbList>\n      <BreadcrumbItem>\n        <BreadcrumbHome href=\"#\" label=\"الرئيسية\" />\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbLink href=\"#\">السابق</BreadcrumbLink>\n      </BreadcrumbItem>\n      <BreadcrumbSeparator />\n      <BreadcrumbItem>\n        <BreadcrumbPage>الحالي</BreadcrumbPage>\n      </BreadcrumbItem>\n    </BreadcrumbList>\n  </Breadcrumb>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

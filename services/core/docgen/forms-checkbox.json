@@ -1,0 +1,216 @@
+{
+  "components": {
+    "forms-checkbox": {
+      "id": "forms-checkbox",
+      "path": "./src/components/checkbox/checkbox.stories.tsx",
+      "name": "Checkbox",
+      "description": "Turn one option on or off, or pick several options from a list. For one choice of many, use `RadioGroup`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Checkbox",
+        "exportName": "Checkbox",
+        "filePath": "src/components/checkbox/checkbox.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional visible label next to the box (otherwise give it an `aria-label` or wrap it in a `<label>`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "src/components/checkbox/checkbox.tsx"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "src/components/checkbox/checkbox.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "CheckedState | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "CheckedState | undefined"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+              }
+            ]
+          },
+          "onCheckedChange": {
+            "name": "onCheckedChange",
+            "required": false,
+            "type": {
+              "name": "(checked: CheckedState) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "CheckboxProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "CheckboxProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-checkbox/dist/index.d.mts"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PrimitivePropsWithRef",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Optional visible label next to the box (otherwise give it an `aria-label` or wrap it in a `<label>`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CheckedState | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CheckedState | undefined"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "CheckedState | undefined"
+          },
+          "table": {
+            "type": {
+              "summary": "CheckedState | undefined"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onCheckedChange": {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(checked: CheckedState) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checked: CheckedState) => void"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

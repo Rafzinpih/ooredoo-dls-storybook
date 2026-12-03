@@ -1,0 +1,182 @@
+{
+  "components": {
+    "feedback-inline-message": {
+      "id": "feedback-inline-message",
+      "path": "./src/components/inline-message/inline-message.stories.tsx",
+      "name": "InlineMessage",
+      "description": "A message that stays on the page, next to the content it's about: an explanation, a warning\nor the result of an action. For short-lived feedback use `toast()`; for a small tag on a card\nuse `Flag`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "InlineMessage",
+        "exportName": "InlineMessage",
+        "filePath": "src/components/inline-message/inline-message.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"informative\" | \"warning\" | \"positive\" | \"negative\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"informative\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"positive\""
+                },
+                {
+                  "value": "\"negative\""
+                }
+              ]
+            },
+            "description": "Colour/meaning (Figma: `Status`).",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "parent": {
+              "name": "InlineMessageProps",
+              "fileName": "src/components/inline-message/inline-message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineMessageProps",
+                "fileName": "src/components/inline-message/inline-message.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Short uppercase heading (Figma: `Show Title` + \"Label\" text). Leave out to hide it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineMessageProps",
+              "fileName": "src/components/inline-message/inline-message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineMessageProps",
+                "fileName": "src/components/inline-message/inline-message.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The message (Figma: `Show Body` + \"Body\" text).",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineMessageProps",
+              "fileName": "src/components/inline-message/inline-message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineMessageProps",
+                "fileName": "src/components/inline-message/inline-message.tsx"
+              }
+            ]
+          },
+          "link": {
+            "name": "link",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "A link after the message (Figma: `Show Link` + the Link instance), e.g. `<Link href=\"…\">Details</Link>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "InlineMessageProps",
+              "fileName": "src/components/inline-message/inline-message.tsx"
+            },
+            "declarations": [
+              {
+                "name": "InlineMessageProps",
+                "fileName": "src/components/inline-message/inline-message.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "Colour/meaning (Figma: `Status`).",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"informative\" | \"warning\" | \"positive\" | \"negative\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "informative",
+              "warning",
+              "positive",
+              "negative"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"informative\" | \"warning\" | \"positive\" | \"negative\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Short uppercase heading (Figma: `Show Title` + \"Label\" text). Leave out to hide it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The message (Figma: `Show Body` + \"Body\" text).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "link": {
+          "name": "link",
+          "description": "A link after the message (Figma: `Show Link` + the Link instance), e.g. `<Link href=\"…\">Details</Link>`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

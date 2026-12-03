@@ -1,0 +1,140 @@
+{
+  "components": {
+    "forms-toggle": {
+      "id": "forms-toggle",
+      "name": "Toggle",
+      "path": "./src/components/toggle/toggle.stories.tsx",
+      "import": "import { Toggle, ToggleItem } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-toggle--left": {
+          "id": "forms-toggle--left",
+          "name": "Left",
+          "snippet": "const Left = () => (\n  <Toggle defaultValue=\"left\" aria-label=\"Billing\">\n    <>\n      <ToggleItem value=\"left\">Option 1</ToggleItem>\n      <ToggleItem value=\"right\">Option 2</ToggleItem>\n    </>\n  </Toggle>\n);",
+          "template": [
+            "const Left = () => (\n  <Toggle",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Billing\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <ToggleItem value=\"left\">Option 1</ToggleItem>\n      <ToggleItem value=\"right\">Option 2</ToggleItem>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toggle>\n);"
+          ]
+        },
+        "forms-toggle--right": {
+          "id": "forms-toggle--right",
+          "name": "Right",
+          "snippet": "const Right = () => (\n  <Toggle defaultValue=\"right\" aria-label=\"Billing\">\n    <>\n      <ToggleItem value=\"left\">Option 1</ToggleItem>\n      <ToggleItem value=\"right\">Option 2</ToggleItem>\n    </>\n  </Toggle>\n);",
+          "template": [
+            "const Right = () => (\n  <Toggle",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"right\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Billing\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <ToggleItem value=\"left\">Option 1</ToggleItem>\n      <ToggleItem value=\"right\">Option 2</ToggleItem>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toggle>\n);"
+          ]
+        },
+        "forms-toggle--full-width": {
+          "id": "forms-toggle--full-width",
+          "name": "Full width (Figma Mobile)",
+          "snippet": "const FullWidth = () => (\n  <Toggle defaultValue=\"left\" className=\"w-80\" aria-label=\"Billing\">\n    <>\n      <ToggleItem value=\"left\">Option 1</ToggleItem>\n      <ToggleItem value=\"right\">Option 2</ToggleItem>\n    </>\n  </Toggle>\n);",
+          "template": [
+            "const FullWidth = () => (\n  <Toggle",
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": " defaultValue=\"left\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "className",
+              "text": " className=\"w-80\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Billing\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "defaultValue",
+                "className",
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    <>\n      <ToggleItem value=\"left\">Option 1</ToggleItem>\n      <ToggleItem value=\"right\">Option 2</ToggleItem>\n    </>",
+              "space": "\n    "
+            },
+            "\n  </Toggle>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

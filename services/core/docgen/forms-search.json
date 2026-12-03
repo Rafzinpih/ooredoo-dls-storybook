@@ -1,0 +1,173 @@
+{
+  "components": {
+    "forms-search": {
+      "id": "forms-search",
+      "path": "./src/components/search/search.stories.tsx",
+      "name": "Search",
+      "description": "Search box for finding pages, products or help topics. For a form field, use `Input`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Search",
+        "exportName": "Search",
+        "filePath": "src/components/search/search.tsx",
+        "props": {
+          "view": {
+            "name": "view",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"first-level\" | \"second-level\"",
+              "value": [
+                {
+                  "value": "\"first-level\""
+                },
+                {
+                  "value": "\"second-level\""
+                }
+              ]
+            },
+            "description": "Which surface it sits on (Figma: `View`). \"first-level\" = on white, \"second-level\" = on a grey\nsection (slightly tinted box). Figma `View=Scroll` (sticky header) isn't built yet.",
+            "defaultValue": {
+              "value": "\"first-level\""
+            },
+            "parent": {
+              "name": "SearchProps",
+              "fileName": "src/components/search/search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SearchProps",
+                "fileName": "src/components/search/search.tsx"
+              }
+            ]
+          },
+          "clearLabel": {
+            "name": "clearLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Accessible name for the clear button.",
+            "defaultValue": {
+              "value": "\"Clear search\""
+            },
+            "parent": {
+              "name": "SearchProps",
+              "fileName": "src/components/search/search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SearchProps",
+                "fileName": "src/components/search/search.tsx"
+              }
+            ]
+          },
+          "onClear": {
+            "name": "onClear",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called after the clear button empties the field.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchProps",
+              "fileName": "src/components/search/search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SearchProps",
+                "fileName": "src/components/search/search.tsx"
+              }
+            ]
+          },
+          "wrapperClassName": {
+            "name": "wrapperClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class for the box. `className` goes on the `<input>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "SearchProps",
+              "fileName": "src/components/search/search.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SearchProps",
+                "fileName": "src/components/search/search.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "view": {
+          "name": "view",
+          "description": "Which surface it sits on (Figma: `View`). \"first-level\" = on white, \"second-level\" = on a grey\nsection (slightly tinted box). Figma `View=Scroll` (sticky header) isn't built yet.",
+          "type": {
+            "required": false,
+            "raw": "\"first-level\" | \"second-level\"",
+            "name": "enum",
+            "value": [
+              "first-level",
+              "second-level"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"first-level\" | \"second-level\""
+            },
+            "defaultValue": {
+              "summary": "\"first-level\""
+            }
+          }
+        },
+        "clearLabel": {
+          "name": "clearLabel",
+          "description": "Accessible name for the clear button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Clear search\""
+            }
+          }
+        },
+        "onClear": {
+          "name": "onClear",
+          "description": "Called after the clear button empties the field.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "wrapperClassName": {
+          "name": "wrapperClassName",
+          "description": "Class for the box. `className` goes on the `<input>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

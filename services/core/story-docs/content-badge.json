@@ -1,0 +1,78 @@
+{
+  "components": {
+    "content-badge": {
+      "id": "content-badge",
+      "name": "Badge",
+      "path": "./src/components/badge/badge.stories.tsx",
+      "import": "import { Badge } from '@ooredoo/dls-react';",
+      "stories": {
+        "content-badge--number": {
+          "id": "content-badge--number",
+          "name": "Number",
+          "snippet": "const Number = () => <Badge>1</Badge>;",
+          "template": [
+            "const Number = () => <Badge",
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "1"
+            },
+            "</Badge>;"
+          ]
+        },
+        "content-badge--dot": {
+          "id": "content-badge--dot",
+          "name": "Without number",
+          "snippet": "const Dot = () => <Badge aria-label=\"New\">{undefined}</Badge>;",
+          "template": [
+            "const Dot = () => <Badge",
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"New\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "aria-label",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "{undefined}"
+            },
+            "</Badge>;"
+          ]
+        },
+        "content-badge--counts": {
+          "id": "content-badge--counts",
+          "name": "Counts",
+          "snippet": "const Counts = () => (\n  <div className=\"flex items-center gap-s\">\n    <Badge>1</Badge>\n    <Badge>9</Badge>\n    <Badge>9+</Badge>\n    <Badge aria-label=\"New\" />\n  </div>\n);",
+          "template": [
+            "const Counts = () => (\n  <div className=\"flex items-center gap-s\">\n    <Badge>1</Badge>\n    <Badge>9</Badge>\n    <Badge>9+</Badge>\n    <Badge aria-label=\"New\" />\n  </div>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

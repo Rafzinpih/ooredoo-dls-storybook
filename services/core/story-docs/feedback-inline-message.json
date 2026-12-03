@@ -1,0 +1,309 @@
+{
+  "components": {
+    "feedback-inline-message": {
+      "id": "feedback-inline-message",
+      "name": "InlineMessage",
+      "path": "./src/components/inline-message/inline-message.stories.tsx",
+      "import": "import { InlineMessage } from '@ooredoo/dls-react';",
+      "stories": {
+        "feedback-inline-message--neutral": {
+          "id": "feedback-inline-message--neutral",
+          "name": "Neutral",
+          "snippet": "const Neutral = () => (\n  <InlineMessage status=\"neutral\" title=\"This is a title\">\n    This is a message\n  </InlineMessage>\n);",
+          "template": [
+            "const Neutral = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"neutral\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        },
+        "feedback-inline-message--informative": {
+          "id": "feedback-inline-message--informative",
+          "name": "Informative",
+          "snippet": "const Informative = () => (\n  <InlineMessage status=\"informative\" title=\"This is a title\">\n    This is a message\n  </InlineMessage>\n);",
+          "template": [
+            "const Informative = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"informative\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        },
+        "feedback-inline-message--warning": {
+          "id": "feedback-inline-message--warning",
+          "name": "Warning",
+          "snippet": "const Warning = () => (\n  <InlineMessage status=\"warning\" title=\"This is a title\">\n    This is a message\n  </InlineMessage>\n);",
+          "template": [
+            "const Warning = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"warning\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        },
+        "feedback-inline-message--positive": {
+          "id": "feedback-inline-message--positive",
+          "name": "Positive",
+          "snippet": "const Positive = () => (\n  <InlineMessage status=\"positive\" title=\"This is a title\">\n    This is a message\n  </InlineMessage>\n);",
+          "template": [
+            "const Positive = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"positive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        },
+        "feedback-inline-message--negative": {
+          "id": "feedback-inline-message--negative",
+          "name": "Negative",
+          "snippet": "const Negative = () => (\n  <InlineMessage status=\"negative\" title=\"This is a title\">\n    This is a message\n  </InlineMessage>\n);",
+          "template": [
+            "const Negative = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"negative\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"This is a title\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        },
+        "feedback-inline-message--with-link": {
+          "id": "feedback-inline-message--with-link",
+          "name": "With link",
+          "snippet": "const WithLink = () => (\n  <InlineMessage\n    status=\"informative\"\n    title=\"This is a title\"\n    link={<a href=\"#details\" className=\"text-link3 underline\">\n      Details\n    </a>}\n  >\n    This is a message\n  </InlineMessage>\n);",
+          "template": [
+            "const WithLink = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"informative\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": "\n    title=\"This is a title\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "link",
+              "text": "\n    link={<a href=\"#details\" className=\"text-link3 underline\">\n      Details\n    </a>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "link",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    This is a message",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        },
+        "feedback-inline-message--all-variants": {
+          "id": "feedback-inline-message--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"grid grid-cols-[repeat(5,20.4375rem)] gap-m\">\n    {([\"neutral\", \"informative\", \"warning\", \"positive\", \"negative\"] as const).map((s) => (\n      <InlineMessage key={s} status={s} title=\"This is a title\">\n        This is a message\n      </InlineMessage>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"grid grid-cols-[repeat(5,20.4375rem)] gap-m\">\n    {([\"neutral\", \"informative\", \"warning\", \"positive\", \"negative\"] as const).map((s) => (\n      <InlineMessage key={s} status={s} title=\"This is a title\">\n        This is a message\n      </InlineMessage>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Same row as Figma: Neutral · Informative · Warning · Positive · Negative."
+        },
+        "feedback-inline-message--arabic": {
+          "id": "feedback-inline-message--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <InlineMessage status=\"positive\" title=\"تم الحفظ\">\n    تم حفظ التغييرات\n  </InlineMessage>\n);",
+          "template": [
+            "const Arabic = () => (\n  <InlineMessage",
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": " status=\"positive\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "title",
+              "text": " title=\"تم الحفظ\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "status",
+                "title",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    تم حفظ التغييرات",
+              "space": "\n    "
+            },
+            "\n  </InlineMessage>\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

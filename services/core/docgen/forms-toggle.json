@@ -1,0 +1,380 @@
+{
+  "components": {
+    "forms-toggle": {
+      "id": "forms-toggle",
+      "path": "./src/components/toggle/toggle.stories.tsx",
+      "name": "Toggle",
+      "description": "Segmented choice between 2–3 options that switches a view or setting immediately.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Toggle",
+        "exportName": "Toggle",
+        "filePath": "src/components/toggle/toggle.tsx",
+        "props": {
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Selected option value (Figma: `Selected=Left|Right`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleProps",
+              "fileName": "src/components/toggle/toggle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleProps",
+                "fileName": "src/components/toggle/toggle.tsx"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Initial option when uncontrolled.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleProps",
+              "fileName": "src/components/toggle/toggle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleProps",
+                "fileName": "src/components/toggle/toggle.tsx"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "Called with the new value. Clicking the selected option does NOT clear it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleProps",
+              "fileName": "src/components/toggle/toggle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleProps",
+                "fileName": "src/components/toggle/toggle.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "`ToggleItem`s.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleProps",
+              "fileName": "src/components/toggle/toggle.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToggleProps",
+                "fileName": "src/components/toggle/toggle.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the group is disabled from user interaction.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ToggleGroupImplProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleGroupImplProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+              }
+            ]
+          },
+          "rovingFocus": {
+            "name": "rovingFocus",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Whether the group should maintain roving focus of its buttons.",
+            "defaultValue": {
+              "value": "true"
+            },
+            "parent": {
+              "name": "ToggleGroupImplProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleGroupImplProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+              }
+            ]
+          },
+          "loop": {
+            "name": "loop",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleGroupImplProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleGroupImplProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+              }
+            ]
+          },
+          "orientation": {
+            "name": "orientation",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"horizontal\" | \"vertical\"",
+              "value": [
+                {
+                  "value": "\"horizontal\""
+                },
+                {
+                  "value": "\"vertical\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleGroupImplProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleGroupImplProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+              }
+            ]
+          },
+          "dir": {
+            "name": "dir",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ltr\" | \"rtl\"",
+              "value": [
+                {
+                  "value": "\"ltr\""
+                },
+                {
+                  "value": "\"rtl\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToggleGroupImplProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "ToggleGroupImplProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-toggle-group/dist/index.d.mts"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PrimitivePropsWithRef",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "value": {
+          "name": "value",
+          "description": "Selected option value (Figma: `Selected=Left|Right`).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "Initial option when uncontrolled.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "Called with the new value. Clicking the selected option does NOT clear it.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "`ToggleItem`s.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Whether the group is disabled from user interaction.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "rovingFocus": {
+          "name": "rovingFocus",
+          "description": "Whether the group should maintain roving focus of its buttons.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "true"
+            }
+          }
+        },
+        "loop": {
+          "name": "loop",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "orientation": {
+          "name": "orientation",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"horizontal\" | \"vertical\"",
+            "name": "enum",
+            "value": [
+              "horizontal",
+              "vertical"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"horizontal\" | \"vertical\""
+            }
+          }
+        },
+        "dir": {
+          "name": "dir",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ltr\" | \"rtl\"",
+            "name": "enum",
+            "value": [
+              "ltr",
+              "rtl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ltr\" | \"rtl\""
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

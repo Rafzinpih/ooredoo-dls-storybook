@@ -1,0 +1,218 @@
+{
+  "components": {
+    "forms-switch-draft": {
+      "id": "forms-switch-draft",
+      "path": "./src/components/switch/switch.stories.tsx",
+      "name": "Switch",
+      "description": "On/off setting that applies immediately (e.g. \"Data roaming\"). Figma: `Selected` → `checked`,\n`State=Disabled` → `disabled`. For choices that need a Save button, use `Checkbox`.",
+      "jsDocTags": {
+        "draft": [
+          "The Figma component is marked \"(draft)\"."
+        ]
+      },
+      "reactComponentMeta": {
+        "displayName": "Switch",
+        "exportName": "Switch",
+        "filePath": "src/components/switch/switch.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Optional visible label next to the switch (otherwise give it an `aria-label`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "src/components/switch/switch.tsx"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "src/components/switch/switch.tsx"
+              }
+            ]
+          },
+          "checked": {
+            "name": "checked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+              }
+            ]
+          },
+          "defaultChecked": {
+            "name": "defaultChecked",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+              }
+            ]
+          },
+          "onCheckedChange": {
+            "name": "onCheckedChange",
+            "required": false,
+            "type": {
+              "name": "(checked: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SwitchProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SwitchProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-switch/dist/index.d.mts"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "PrimitivePropsWithRef",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-primitive/dist/index.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Optional visible label next to the switch (otherwise give it an `aria-label`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "checked": {
+          "name": "checked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultChecked": {
+          "name": "defaultChecked",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onCheckedChange": {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(checked: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(checked: boolean) => void"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        }
+      }
+    }
+  }
+}

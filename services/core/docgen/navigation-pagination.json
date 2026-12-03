@@ -1,0 +1,192 @@
+{
+  "components": {
+    "navigation-pagination": {
+      "id": "navigation-pagination",
+      "path": "./src/components/pagination/pagination.stories.tsx",
+      "name": "Pagination",
+      "description": "Moves through pages of a long list. Renders a `<nav aria-label=\"Pagination\">`.\nArrows flip automatically in Arabic.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Pagination",
+        "exportName": "Pagination",
+        "filePath": "src/components/pagination/pagination.tsx",
+        "props": {
+          "page": {
+            "name": "page",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Current page, starting at 1.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/pagination/pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/pagination/pagination.tsx"
+              }
+            ]
+          },
+          "total": {
+            "name": "total",
+            "required": true,
+            "type": {
+              "name": "number"
+            },
+            "description": "Total number of pages.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/pagination/pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/pagination/pagination.tsx"
+              }
+            ]
+          },
+          "onPageChange": {
+            "name": "onPageChange",
+            "required": true,
+            "type": {
+              "name": "(page: number) => void"
+            },
+            "description": "Called with the new page number.",
+            "defaultValue": null,
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/pagination/pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/pagination/pagination.tsx"
+              }
+            ]
+          },
+          "maxNumbers": {
+            "name": "maxNumbers",
+            "required": false,
+            "type": {
+              "name": "number"
+            },
+            "description": "Up to this many pages, every number is shown. Above it, the compact\n\"current / total\" form with first/last buttons is used (Figma `>10=True`).",
+            "defaultValue": {
+              "value": "5"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/pagination/pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/pagination/pagination.tsx"
+              }
+            ]
+          },
+          "labels": {
+            "name": "labels",
+            "required": false,
+            "type": {
+              "name": "{ first?: string | undefined; previous?: string | undefined; next?: string | undefined; last?: string | undefined; page?: ((n: number) => string) | undefined; }"
+            },
+            "description": "Screen-reader labels (translate for Arabic).",
+            "defaultValue": {
+              "value": "{}"
+            },
+            "parent": {
+              "name": "PaginationProps",
+              "fileName": "src/components/pagination/pagination.tsx"
+            },
+            "declarations": [
+              {
+                "name": "PaginationProps",
+                "fileName": "src/components/pagination/pagination.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "page": {
+          "name": "page",
+          "description": "Current page, starting at 1.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "total": {
+          "name": "total",
+          "description": "Total number of pages.",
+          "type": {
+            "required": true,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            }
+          }
+        },
+        "onPageChange": {
+          "name": "onPageChange",
+          "description": "Called with the new page number.",
+          "type": {
+            "required": true,
+            "name": "function",
+            "value": "(page: number) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(page: number) => void"
+            }
+          }
+        },
+        "maxNumbers": {
+          "name": "maxNumbers",
+          "description": "Up to this many pages, every number is shown. Above it, the compact\n\"current / total\" form with first/last buttons is used (Figma `>10=True`).",
+          "type": {
+            "required": false,
+            "name": "number"
+          },
+          "table": {
+            "type": {
+              "summary": "number"
+            },
+            "defaultValue": {
+              "summary": "5"
+            }
+          }
+        },
+        "labels": {
+          "name": "labels",
+          "description": "Screen-reader labels (translate for Arabic).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "{ first?: string | undefined; previous?: string | undefined; next?: string | undefined; last?: string | undefined; page?: ((n: number) => string) | undefined; }"
+          },
+          "table": {
+            "type": {
+              "summary": "{ first?: string | undefined; previous?: string | undefined; next?: string | undefined; last?: string | undefined; page?: ((n: number) => string) | undefined; }"
+            },
+            "defaultValue": {
+              "summary": "{  }"
+            }
+          }
+        }
+      }
+    }
+  }
+}

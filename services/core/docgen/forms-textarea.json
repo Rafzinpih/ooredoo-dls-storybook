@@ -1,0 +1,229 @@
+{
+  "components": {
+    "forms-textarea": {
+      "id": "forms-textarea",
+      "path": "./src/components/textarea/textarea.stories.tsx",
+      "name": "Textarea",
+      "description": "Multi-line text field for messages, comments and feedback. For one line use `Input`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Textarea",
+        "exportName": "Textarea",
+        "filePath": "src/components/textarea/textarea.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Field label (Figma: `Label` + `Show Label`). Shown above the box once the field has a value.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/textarea/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/textarea/textarea.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Helper text under the box (Figma: `Show Helper Text`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/textarea/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/textarea/textarea.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "Validation result (Figma: `State=Error` / `State=Success`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/textarea/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/textarea/textarea.tsx"
+              }
+            ]
+          },
+          "trailingIcon": {
+            "name": "trailingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon in the top-end corner (Figma: `Show Trailing Icon` + `Close` / `Check`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/textarea/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/textarea/textarea.tsx"
+              }
+            ]
+          },
+          "showCounter": {
+            "name": "showCounter",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows \"12 / 200\" under the box; needs `maxLength` (Figma: `Show Counter`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/textarea/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/textarea/textarea.tsx"
+              }
+            ]
+          },
+          "wrapperClassName": {
+            "name": "wrapperClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class for the outer wrapper. `className` goes on the `<textarea>`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "TextareaProps",
+              "fileName": "src/components/textarea/textarea.tsx"
+            },
+            "declarations": [
+              {
+                "name": "TextareaProps",
+                "fileName": "src/components/textarea/textarea.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Field label (Figma: `Label` + `Show Label`). Shown above the box once the field has a value.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Helper text under the box (Figma: `Show Helper Text`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Validation result (Figma: `State=Error` / `State=Success`).",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"success\""
+            }
+          }
+        },
+        "trailingIcon": {
+          "name": "trailingIcon",
+          "description": "Icon in the top-end corner (Figma: `Show Trailing Icon` + `Close` / `Check`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "showCounter": {
+          "name": "showCounter",
+          "description": "Shows \"12 / 200\" under the box; needs `maxLength` (Figma: `Show Counter`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "wrapperClassName": {
+          "name": "wrapperClassName",
+          "description": "Class for the outer wrapper. `className` goes on the `<textarea>`.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        }
+      }
+    }
+  }
+}

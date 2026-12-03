@@ -1,0 +1,411 @@
+{
+  "components": {
+    "forms-input": {
+      "id": "forms-input",
+      "name": "Input",
+      "path": "./src/components/input/input.stories.tsx",
+      "import": "import { Cube } from '@phosphor-icons/react';\nimport { Input } from '@ooredoo/dls-react';",
+      "stories": {
+        "forms-input--empty": {
+          "id": "forms-input--empty",
+          "name": "Empty",
+          "snippet": "const Empty = () => (\n  <Input label=\"Label\" placeholder=\"Placeholder\" hint=\"Hint text\" />\n);",
+          "template": [
+            "const Empty = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": " label=\"Label\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": " placeholder=\"Placeholder\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": " hint=\"Hint text\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "forms-input--populated": {
+          "id": "forms-input--populated",
+          "name": "Populated",
+          "snippet": "const Populated = () => (\n  <Input\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Input text\"\n  />\n);",
+          "template": [
+            "const Populated = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--with-icon": {
+          "id": "forms-input--with-icon",
+          "name": "With leading icon",
+          "snippet": "const WithIcon = () => (\n  <Input\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Input text\"\n    leadingIcon={<Cube />}\n  />\n);",
+          "template": [
+            "const WithIcon = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": "\n    leadingIcon={<Cube />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "leadingIcon"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--error": {
+          "id": "forms-input--error",
+          "name": "Error",
+          "snippet": "const Error = () => (\n  <Input\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Enter a valid number\"\n    defaultValue=\"Input text\"\n    status=\"error\"\n  />\n);",
+          "template": [
+            "const Error = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Enter a valid number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"error\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--success": {
+          "id": "forms-input--success",
+          "name": "Success",
+          "snippet": "const Success = () => (\n  <Input\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Looks good\"\n    defaultValue=\"Input text\"\n    status=\"success\"\n  />\n);",
+          "template": [
+            "const Success = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Looks good\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "status",
+              "text": "\n    status=\"success\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "status"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--disabled": {
+          "id": "forms-input--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Input\n    label=\"Label\"\n    placeholder=\"Placeholder\"\n    hint=\"Hint text\"\n    defaultValue=\"Input text\"\n    disabled\n  />\n);",
+          "template": [
+            "const Disabled = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Label\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"Placeholder\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "defaultValue",
+              "text": "\n    defaultValue=\"Input text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": "\n    disabled",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "defaultValue",
+                "disabled"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--numeric": {
+          "id": "forms-input--numeric",
+          "name": "Numeric",
+          "snippet": "const Numeric = () => (\n  <Input\n    label=\"Amount\"\n    placeholder=\"000\"\n    hint=\"Hint text\"\n    inputMode=\"numeric\"\n    type=\"number\"\n  />\n);",
+          "template": [
+            "const Numeric = () => (\n  <Input",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n    label=\"Amount\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n    placeholder=\"000\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n    hint=\"Hint text\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "inputMode",
+              "text": "\n    inputMode=\"numeric\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "type",
+              "text": "\n    type=\"number\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint",
+                "inputMode",
+                "type"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "forms-input--clearable": {
+          "id": "forms-input--clearable",
+          "name": "Clearable",
+          "snippet": "const Clearable = () => <ClearableDemo\n  label=\"Label\"\n  placeholder=\"Placeholder\"\n  hint=\"Hint text\"\n/>;",
+          "template": [
+            "const Clearable = () => <ClearableDemo",
+            {
+              "kind": "attr",
+              "arg": "label",
+              "text": "\n  label=\"Label\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "placeholder",
+              "text": "\n  placeholder=\"Placeholder\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attr",
+              "arg": "hint",
+              "text": "\n  hint=\"Hint text\"",
+              "space": "\n  "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "label",
+                "placeholder",
+                "hint"
+              ],
+              "separator": "\n  ",
+              "text": "",
+              "space": "\n  "
+            },
+            "\n/>;"
+          ]
+        },
+        "forms-input--all-states": {
+          "id": "forms-input--all-states",
+          "name": "All states (Figma grid)",
+          "snippet": "const AllStates = () => (\n  <div className=\"grid w-max grid-cols-3 gap-x-lg gap-y-m\">\n    {STATES.map((s) => (\n      <div key={s} className=\"w-72\">\n        <p className=\"mb-xxs text-lg2 text-muted-foreground capitalize\">{s}</p>\n        <InputWithForcedState state={s} />\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllStates = () => (\n  <div className=\"grid w-max grid-cols-3 gap-x-lg gap-y-m\">\n    {STATES.map((s) => (\n      <div key={s} className=\"w-72\">\n        <p className=\"mb-xxs text-lg2 text-muted-foreground capitalize\">{s}</p>\n        <InputWithForcedState state={s} />\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Same states as Figma (Hover and Focus forced with data attributes)."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

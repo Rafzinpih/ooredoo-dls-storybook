@@ -1,0 +1,18 @@
+{
+  "components": {
+    "navigation-breadcrumb": {
+      "id": "navigation-breadcrumb",
+      "path": "./src/components/breadcrumb/breadcrumb.stories.tsx",
+      "name": "Breadcrumb",
+      "description": "Wrapper: a `<nav aria-label=\"Breadcrumb\">`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Breadcrumb",
+        "exportName": "Breadcrumb",
+        "filePath": "src/components/breadcrumb/breadcrumb.tsx",
+        "props": {}
+      },
+      "argTypes": {}
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "components": {
+    "feedback-progress-bar": {
+      "id": "feedback-progress-bar",
+      "name": "ProgressBar",
+      "path": "./src/components/progress-bar/progress-bar.stories.tsx",
+      "import": "import { ProgressBar } from '@ooredoo/dls-react';",
+      "stories": {
+        "feedback-progress-bar--linear": {
+          "id": "feedback-progress-bar--linear",
+          "name": "Linear",
+          "snippet": "const Linear = () => (\n  <ProgressBar variant=\"linear\" value={50} aria-label=\"Progress\" />\n);",
+          "template": [
+            "const Linear = () => (\n  <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"linear\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": " value={50}",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": " aria-label=\"Progress\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "value",
+                "aria-label"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            " />\n);"
+          ]
+        },
+        "feedback-progress-bar--stepper": {
+          "id": "feedback-progress-bar--stepper",
+          "name": "Stepper",
+          "snippet": "const Stepper = () => (\n  <ProgressBar\n    variant=\"stepper\"\n    value={3}\n    aria-label=\"Checkout progress\"\n    steps={4}\n  />\n);",
+          "template": [
+            "const Stepper = () => (\n  <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"stepper\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={3}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Checkout progress\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "value",
+                "aria-label",
+                "steps"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        },
+        "feedback-progress-bar--all-variants": {
+          "id": "feedback-progress-bar--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex gap-xxl\">\n    <div className=\"flex w-50 shrink-0 flex-col gap-lg\">\n      {[100, 90, 80, 70, 60, 50, 40, 30, 20, 10, 0].map((v) => (\n        <ProgressBar key={v} value={v} aria-label={`${v}%`} />\n      ))}\n    </div>\n    <div className=\"flex flex-col gap-lg\">\n      {[2, 3, 4, 5].map((n) => (\n        <ProgressBar\n          key={n}\n          variant=\"stepper\"\n          steps={n}\n          value={n - 1}\n          aria-label={`Step ${n - 1} of ${n}`}\n        />\n      ))}\n    </div>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex gap-xxl\">\n    <div className=\"flex w-50 shrink-0 flex-col gap-lg\">\n      {[100, 90, 80, 70, 60, 50, 40, 30, 20, 10, 0].map((v) => (\n        <ProgressBar key={v} value={v} aria-label={`${v}%`} />\n      ))}\n    </div>\n    <div className=\"flex flex-col gap-lg\">\n      {[2, 3, 4, 5].map((n) => (\n        <ProgressBar\n          key={n}\n          variant=\"stepper\"\n          steps={n}\n          value={n - 1}\n          aria-label={`Step ${n - 1} of ${n}`}\n        />\n      ))}\n    </div>\n  </div>\n);"
+          ],
+          "description": "Figma rows: linear 100% … 0%, and steppers with 2–5 steps (Figma's default: last step not done yet)."
+        },
+        "feedback-progress-bar--arabic": {
+          "id": "feedback-progress-bar--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <ProgressBar\n    variant=\"stepper\"\n    value={2}\n    aria-label=\"التقدم\"\n    steps={4}\n    stepLabel=\"خطوة\"\n  />\n);",
+          "template": [
+            "const Arabic = () => (\n  <ProgressBar",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"stepper\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "value",
+              "text": "\n    value={2}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"التقدم\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "steps",
+              "text": "\n    steps={4}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "stepLabel",
+              "text": "\n    stepLabel=\"خطوة\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "value",
+                "aria-label",
+                "steps",
+                "stepLabel"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  />\n);"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,727 @@
+{
+  "components": {
+    "forms-dropdown": {
+      "id": "forms-dropdown",
+      "path": "./src/components/dropdown/dropdown.stories.tsx",
+      "name": "Dropdown",
+      "description": "Pick one option from a list. Use for 5+ options or when space is tight.\nFor 2 options use `Toggle`, for a few visible options use `RadioGroup`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Dropdown",
+        "exportName": "Dropdown",
+        "filePath": "src/components/dropdown/dropdown.tsx",
+        "props": {
+          "label": {
+            "name": "label",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Field label (Figma: Label). Shown once a value is chosen.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "placeholder": {
+            "name": "placeholder",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Text while nothing is chosen. Defaults to the label.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "hint": {
+            "name": "hint",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Helper text under the field (Figma: `Show Helper Text`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"error\" | \"success\"",
+              "value": [
+                {
+                  "value": "\"error\""
+                },
+                {
+                  "value": "\"success\""
+                }
+              ]
+            },
+            "description": "Validation result (Figma: `State=Error` / `State=Success`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "leadingIcon": {
+            "name": "leadingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon at the start of the field (Figma: `Show Leading Icon`).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "id": {
+            "name": "id",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "id for the trigger button (also wires the label).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "className": {
+            "name": "className",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class for the outer wrapper.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "triggerClassName": {
+            "name": "triggerClassName",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Class for the trigger (the field box).",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": true,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The options: `DropdownItem`, optionally grouped with `DropdownGroup` + `DropdownLabel`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "DropdownProps",
+              "fileName": "src/components/dropdown/dropdown.tsx"
+            },
+            "declarations": [
+              {
+                "name": "DropdownProps",
+                "fileName": "src/components/dropdown/dropdown.tsx"
+              }
+            ]
+          },
+          "open": {
+            "name": "open",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "defaultOpen": {
+            "name": "defaultOpen",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "onOpenChange": {
+            "name": "onOpenChange",
+            "required": false,
+            "type": {
+              "name": "(open: boolean) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "dir": {
+            "name": "dir",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"ltr\" | \"rtl\"",
+              "value": [
+                {
+                  "value": "\"ltr\""
+                },
+                {
+                  "value": "\"rtl\""
+                }
+              ]
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "name": {
+            "name": "name",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "autoComplete": {
+            "name": "autoComplete",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "required": {
+            "name": "required",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "form": {
+            "name": "form",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectSharedProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "SelectSharedProps",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "value": {
+            "name": "value",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "defaultValue": {
+            "name": "defaultValue",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          },
+          "onValueChange": {
+            "name": "onValueChange",
+            "required": false,
+            "type": {
+              "name": "(value: string) => void"
+            },
+            "description": "",
+            "defaultValue": null,
+            "parent": {
+              "name": "SelectProps",
+              "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+            },
+            "declarations": [
+              {
+                "name": "TypeLiteral",
+                "fileName": "../../../../../../../Users/rafzinpihorizons/Desktop/Project/Dev/Code/ODS/node_modules/@radix-ui/react-select/dist/index.d.mts"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "label": {
+          "name": "label",
+          "description": "Field label (Figma: Label). Shown once a value is chosen.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "placeholder": {
+          "name": "placeholder",
+          "description": "Text while nothing is chosen. Defaults to the label.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "hint": {
+          "name": "hint",
+          "description": "Helper text under the field (Figma: `Show Helper Text`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "status": {
+          "name": "status",
+          "description": "Validation result (Figma: `State=Error` / `State=Success`).",
+          "type": {
+            "required": false,
+            "raw": "\"error\" | \"success\"",
+            "name": "enum",
+            "value": [
+              "error",
+              "success"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"error\" | \"success\""
+            }
+          }
+        },
+        "leadingIcon": {
+          "name": "leadingIcon",
+          "description": "Icon at the start of the field (Figma: `Show Leading Icon`).",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "id": {
+          "name": "id",
+          "description": "id for the trigger button (also wires the label).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "className": {
+          "name": "className",
+          "description": "Class for the outer wrapper.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "triggerClassName": {
+          "name": "triggerClassName",
+          "description": "Class for the trigger (the field box).",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The options: `DropdownItem`, optionally grouped with `DropdownGroup` + `DropdownLabel`.",
+          "type": {
+            "required": true,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "open": {
+          "name": "open",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "defaultOpen": {
+          "name": "defaultOpen",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "onOpenChange": {
+          "name": "onOpenChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(open: boolean) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(open: boolean) => void"
+            }
+          }
+        },
+        "dir": {
+          "name": "dir",
+          "description": "",
+          "type": {
+            "required": false,
+            "raw": "\"ltr\" | \"rtl\"",
+            "name": "enum",
+            "value": [
+              "ltr",
+              "rtl"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"ltr\" | \"rtl\""
+            }
+          }
+        },
+        "name": {
+          "name": "name",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "autoComplete": {
+          "name": "autoComplete",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "required": {
+          "name": "required",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            }
+          }
+        },
+        "form": {
+          "name": "form",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "value": {
+          "name": "value",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "defaultValue": {
+          "name": "defaultValue",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            }
+          }
+        },
+        "onValueChange": {
+          "name": "onValueChange",
+          "description": "",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "(value: string) => void"
+          },
+          "table": {
+            "type": {
+              "summary": "(value: string) => void"
+            }
+          }
+        }
+      }
+    }
+  }
+}

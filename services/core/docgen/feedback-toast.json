@@ -1,0 +1,248 @@
+{
+  "components": {
+    "feedback-toast": {
+      "id": "feedback-toast",
+      "path": "./src/components/toast/toast.stories.tsx",
+      "name": "Toast",
+      "description": "The toast box itself. Most apps don't render this directly: put one `<Toaster />` at the\napp root and call `toast({ status, title, body })`. Use `<Toast>` for static previews.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Toast",
+        "exportName": "Toast",
+        "filePath": "src/components/toast/toast.tsx",
+        "props": {
+          "status": {
+            "name": "status",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"neutral\" | \"negative\" | \"positive\"",
+              "value": [
+                {
+                  "value": "\"neutral\""
+                },
+                {
+                  "value": "\"negative\""
+                },
+                {
+                  "value": "\"positive\""
+                }
+              ]
+            },
+            "description": "Colour/meaning (Figma: `Status`).",
+            "defaultValue": {
+              "value": "\"neutral\""
+            },
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          },
+          "title": {
+            "name": "title",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Short uppercase heading (Figma: `Show Title` + the \"Label\" text layer). Leave out to hide it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The message (Figma: `Show Body` + the \"Body\" text layer). Leave out to hide it.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          },
+          "dismissible": {
+            "name": "dismissible",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Shows a close (X) button (Figma: `Dismissible`; Arabic set spells it `Dismissable`).",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          },
+          "onDismiss": {
+            "name": "onDismiss",
+            "required": false,
+            "type": {
+              "name": "() => void"
+            },
+            "description": "Called when the close button is pressed. `toast()` wires this up for you.",
+            "defaultValue": null,
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          },
+          "dismissLabel": {
+            "name": "dismissLabel",
+            "required": false,
+            "type": {
+              "name": "string"
+            },
+            "description": "Screen-reader name of the close button.",
+            "defaultValue": {
+              "value": "\"Dismiss\""
+            },
+            "parent": {
+              "name": "ToastProps",
+              "fileName": "src/components/toast/toast.tsx"
+            },
+            "declarations": [
+              {
+                "name": "ToastProps",
+                "fileName": "src/components/toast/toast.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "status": {
+          "name": "status",
+          "description": "Colour/meaning (Figma: `Status`).",
+          "type": {
+            "required": false,
+            "raw": "\"neutral\" | \"negative\" | \"positive\"",
+            "name": "enum",
+            "value": [
+              "neutral",
+              "negative",
+              "positive"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"neutral\" | \"negative\" | \"positive\""
+            },
+            "defaultValue": {
+              "summary": "\"neutral\""
+            }
+          }
+        },
+        "title": {
+          "name": "title",
+          "description": "Short uppercase heading (Figma: `Show Title` + the \"Label\" text layer). Leave out to hide it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The message (Figma: `Show Body` + the \"Body\" text layer). Leave out to hide it.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "dismissible": {
+          "name": "dismissible",
+          "description": "Shows a close (X) button (Figma: `Dismissible`; Arabic set spells it `Dismissable`).",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "onDismiss": {
+          "name": "onDismiss",
+          "description": "Called when the close button is pressed. `toast()` wires this up for you.",
+          "type": {
+            "required": false,
+            "name": "function",
+            "value": "() => void"
+          },
+          "table": {
+            "type": {
+              "summary": "() => void"
+            }
+          }
+        },
+        "dismissLabel": {
+          "name": "dismissLabel",
+          "description": "Screen-reader name of the close button.",
+          "type": {
+            "required": false,
+            "name": "string"
+          },
+          "table": {
+            "type": {
+              "summary": "string"
+            },
+            "defaultValue": {
+              "summary": "\"Dismiss\""
+            }
+          }
+        }
+      }
+    }
+  }
+}

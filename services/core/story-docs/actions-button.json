@@ -1,0 +1,411 @@
+{
+  "components": {
+    "actions-button": {
+      "id": "actions-button",
+      "name": "Button",
+      "path": "./src/components/button/button.stories.tsx",
+      "import": "import { ArrowLeft, ArrowRight, ShoppingCart } from '@phosphor-icons/react';\nimport { Badge, Button } from '@ooredoo/dls-react';",
+      "stories": {
+        "actions-button--primary": {
+          "id": "actions-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button variant=\"primary\" size=\"large\">Label</Button>;",
+          "template": [
+            "const Primary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Label"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--secondary": {
+          "id": "actions-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button variant=\"secondary\" size=\"large\">Label</Button>;",
+          "template": [
+            "const Secondary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"secondary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Label"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--tertiary": {
+          "id": "actions-button--tertiary",
+          "name": "Tertiary",
+          "snippet": "const Tertiary = () => <Button variant=\"tertiary\" size=\"large\">Label</Button>;",
+          "template": [
+            "const Tertiary = () => <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"tertiary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Label"
+            },
+            "</Button>;"
+          ]
+        },
+        "actions-button--with-icons": {
+          "id": "actions-button--with-icons",
+          "name": "With icons",
+          "snippet": "const WithIcons = () => (\n  <Button\n    variant=\"primary\"\n    size=\"large\"\n    leadingIcon={<ShoppingCart />}\n    trailingIcon={<ArrowRight className=\"rtl:-scale-x-100\" />}\n  >\n    Add to cart\n  </Button>\n);",
+          "template": [
+            "const WithIcons = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": "\n    leadingIcon={<ShoppingCart />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "trailingIcon",
+              "text": "\n    trailingIcon={<ArrowRight className=\"rtl:-scale-x-100\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "leadingIcon",
+                "trailingIcon",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Add to cart",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "actions-button--icon-only": {
+          "id": "actions-button--icon-only",
+          "name": "Icon only",
+          "snippet": "const IconOnly = () => (\n  <Button\n    variant=\"primary\"\n    size=\"large\"\n    iconOnly\n    icon={<ArrowRight className=\"rtl:-scale-x-100\" />}\n    aria-label=\"Next\"\n  >\n    {undefined}\n  </Button>\n);",
+          "template": [
+            "const IconOnly = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "iconOnly",
+              "text": "\n    iconOnly",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "icon",
+              "text": "\n    icon={<ArrowRight className=\"rtl:-scale-x-100\" />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "aria-label",
+              "text": "\n    aria-label=\"Next\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "iconOnly",
+                "icon",
+                "aria-label",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    {undefined}",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "actions-button--with-badge": {
+          "id": "actions-button--with-badge",
+          "name": "With badge",
+          "snippet": "const WithBadge = () => (\n  <Button\n    variant=\"primary\"\n    size=\"large\"\n    badge={<Badge aria-label=\"2 items\">2</Badge>}\n    leadingIcon={<ShoppingCart />}\n  >\n    Cart\n  </Button>\n);",
+          "template": [
+            "const WithBadge = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": "\n    variant=\"primary\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": "\n    size=\"large\"",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "badge",
+              "text": "\n    badge={<Badge aria-label=\"2 items\">2</Badge>}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attr",
+              "arg": "leadingIcon",
+              "text": "\n    leadingIcon={<ShoppingCart />}",
+              "space": "\n    "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "badge",
+                "leadingIcon",
+                "children"
+              ],
+              "separator": "\n    ",
+              "text": "",
+              "space": "\n    "
+            },
+            "\n  >",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Cart",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "actions-button--disabled": {
+          "id": "actions-button--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => (\n  <Button variant=\"primary\" size=\"large\" disabled>\n    Label\n  </Button>\n);",
+          "template": [
+            "const Disabled = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "disabled",
+              "text": " disabled",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "disabled",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Label",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "actions-button--loading": {
+          "id": "actions-button--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => (\n  <Button variant=\"primary\" size=\"large\" loading>\n    Label\n  </Button>\n);",
+          "template": [
+            "const Loading = () => (\n  <Button",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"primary\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "size",
+              "text": " size=\"large\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "loading",
+              "text": " loading",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "size",
+                "loading",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "\n    Label",
+              "space": "\n    "
+            },
+            "\n  </Button>\n);"
+          ]
+        },
+        "actions-button--all-variants": {
+          "id": "actions-button--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    <div className=\"grid grid-cols-[7rem_repeat(6,7.5rem)] gap-s text-lg2 text-muted-foreground\">\n      <span />\n      {STATES.map((s) => (\n        <span key={s} className=\"capitalize\">\n          {s}\n        </span>\n      ))}\n    </div>\n    {VARIANTS.map((variant) =>\n      SIZES.map((size) =>\n        [false, true].map((iconOnly) => (\n          <div\n            key={variant + size + iconOnly}\n            className=\"grid grid-cols-[7rem_repeat(6,7.5rem)] items-center gap-s\"\n          >\n            <span className=\"text-lg2 text-muted-foreground\">\n              {variant} · {size}\n              {iconOnly ? \" · icon\" : \"\"}\n            </span>\n            {STATES.map((state) => (\n              <div key={state}>\n                <Button\n                  variant={variant}\n                  size={size}\n                  iconOnly={iconOnly}\n                  icon={<ArrowRight className=\"rtl:-scale-x-100\" />}\n                  aria-label={iconOnly ? \"Next\" : undefined}\n                  disabled={state === \"disabled\"}\n                  loading={state === \"loading\"}\n                  data-hover={state === \"hover\" || undefined}\n                  data-active={state === \"active\" || undefined}\n                  data-focus={state === \"focus\" || undefined}\n                >\n                  {iconOnly ? undefined : \"Label\"}\n                </Button>\n              </div>\n            ))}\n          </div>\n        )),\n      ),\n    )}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-m\">\n    <div className=\"grid grid-cols-[7rem_repeat(6,7.5rem)] gap-s text-lg2 text-muted-foreground\">\n      <span />\n      {STATES.map((s) => (\n        <span key={s} className=\"capitalize\">\n          {s}\n        </span>\n      ))}\n    </div>\n    {VARIANTS.map((variant) =>\n      SIZES.map((size) =>\n        [false, true].map((iconOnly) => (\n          <div\n            key={variant + size + iconOnly}\n            className=\"grid grid-cols-[7rem_repeat(6,7.5rem)] items-center gap-s\"\n          >\n            <span className=\"text-lg2 text-muted-foreground\">\n              {variant} · {size}\n              {iconOnly ? \" · icon\" : \"\"}\n            </span>\n            {STATES.map((state) => (\n              <div key={state}>\n                <Button\n                  variant={variant}\n                  size={size}\n                  iconOnly={iconOnly}\n                  icon={<ArrowRight className=\"rtl:-scale-x-100\" />}\n                  aria-label={iconOnly ? \"Next\" : undefined}\n                  disabled={state === \"disabled\"}\n                  loading={state === \"loading\"}\n                  data-hover={state === \"hover\" || undefined}\n                  data-active={state === \"active\" || undefined}\n                  data-focus={state === \"focus\" || undefined}\n                >\n                  {iconOnly ? undefined : \"Label\"}\n                </Button>\n              </div>\n            ))}\n          </div>\n        )),\n      ),\n    )}\n  </div>\n);"
+          ],
+          "description": "The same grid as the Figma component set: Enabled · Hover · Active · Focus · Disabled · Loading.\nHover, Active and Focus are forced here with data attributes so they can be compared with Figma;\nin real use they come from the mouse and keyboard."
+        },
+        "actions-button--arabic": {
+          "id": "actions-button--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => (\n  <div className=\"flex gap-s\">\n    <Button leadingIcon={<ArrowLeft className=\"rtl:-scale-x-100\" />} variant=\"secondary\">\n      رجوع\n    </Button>\n    <Button trailingIcon={<ArrowRight className=\"rtl:-scale-x-100\" />}>متابعة</Button>\n  </div>\n);",
+          "template": [
+            "const Arabic = () => (\n  <div className=\"flex gap-s\">\n    <Button leadingIcon={<ArrowLeft className=\"rtl:-scale-x-100\" />} variant=\"secondary\">\n      رجوع\n    </Button>\n    <Button trailingIcon={<ArrowRight className=\"rtl:-scale-x-100\" />}>متابعة</Button>\n  </div>\n);"
+          ],
+          "description": "Shows the same buttons in Arabic. Switch the toolbar \"Language\" to العربية to flip direction."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

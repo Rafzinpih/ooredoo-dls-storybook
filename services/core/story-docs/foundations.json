@@ -1,0 +1,58 @@
+{
+  "components": {
+    "foundations": {
+      "id": "foundations",
+      "name": "Foundations",
+      "path": "./src/foundations/foundations.stories.tsx",
+      "import": "import { ArrowRight } from '@phosphor-icons/react';\nimport { IconLibrary } from '@ooredoo/dls-react';",
+      "stories": {
+        "foundations--colours": {
+          "id": "foundations--colours",
+          "name": "Colours",
+          "snippet": "const Colours = () => (\n  <div className=\"flex flex-col gap-lg\">\n    <div className=\"grid grid-cols-[repeat(auto-fill,minmax(13rem,1fr))] gap-s\">\n      {ROLES.map(([bg, fg]) => (\n        <div\n          key={bg}\n          className=\"rounded-sm border p-s\"\n          style={{ background: `var(--${bg})`, color: `var(--${fg})` }}\n        >\n          <div className=\"text-lb3\">bg-{bg}</div>\n          <div className=\"text-lg2\">text-{fg}</div>\n        </div>\n      ))}\n    </div>\n    <div className=\"grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-s\">\n      {SINGLE.map((r) => (\n        <div key={r} className=\"flex items-center gap-xxs\">\n          <span className=\"size-8 rounded-xs border\" style={{ background: `var(--${r})` }} />\n          <span className=\"text-lg2\">{r}</span>\n        </div>\n      ))}\n    </div>\n  </div>\n);",
+          "template": [
+            "const Colours = () => (\n  <div className=\"flex flex-col gap-lg\">\n    <div className=\"grid grid-cols-[repeat(auto-fill,minmax(13rem,1fr))] gap-s\">\n      {ROLES.map(([bg, fg]) => (\n        <div\n          key={bg}\n          className=\"rounded-sm border p-s\"\n          style={{ background: `var(--${bg})`, color: `var(--${fg})` }}\n        >\n          <div className=\"text-lb3\">bg-{bg}</div>\n          <div className=\"text-lg2\">text-{fg}</div>\n        </div>\n      ))}\n    </div>\n    <div className=\"grid grid-cols-[repeat(auto-fill,minmax(9rem,1fr))] gap-s\">\n      {SINGLE.map((r) => (\n        <div key={r} className=\"flex items-center gap-xxs\">\n          <span className=\"size-8 rounded-xs border\" style={{ background: `var(--${r})` }} />\n          <span className=\"text-lg2\">{r}</span>\n        </div>\n      ))}\n    </div>\n  </div>\n);"
+          ],
+          "description": "Colour roles. Use them as Tailwind classes: `bg-primary`, `text-muted-foreground`, `border-border`. Switch the theme in the toolbar to see dark."
+        },
+        "foundations--typography": {
+          "id": "foundations--typography",
+          "name": "Typography",
+          "snippet": "const Typography = () => (\n  <div className=\"flex flex-col gap-xs\">\n    {TYPE_SCALE.map((name, i) => (\n      <div key={name} className=\"flex items-baseline gap-m border-b pb-xxs\">\n        <code className=\"w-36 shrink-0 text-lg2 text-muted-foreground\">text-{name}</code>\n        <span className={TYPE_CLASSES[i]}>Ooredoo 123 · أوريدو</span>\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Typography = () => (\n  <div className=\"flex flex-col gap-xs\">\n    {TYPE_SCALE.map((name, i) => (\n      <div key={name} className=\"flex items-baseline gap-m border-b pb-xxs\">\n        <code className=\"w-36 shrink-0 text-lg2 text-muted-foreground\">text-{name}</code>\n        <span className={TYPE_CLASSES[i]}>Ooredoo 123 · أوريدو</span>\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Type scale from the Figma text styles. Headings and numbers grow at ≥768px (Figma \"Desktop & Tablet\")."
+        },
+        "foundations--spacing-and-radius": {
+          "id": "foundations--spacing-and-radius",
+          "name": "Spacing & radius",
+          "snippet": "const SpacingAndRadius = () => (\n  <div className=\"flex flex-col gap-xl\">\n    <div className=\"flex flex-col gap-xxs\">\n      {SPACING.map((s) => (\n        <div key={s} className=\"flex items-center gap-s\">\n          <code className=\"w-24 text-lg2 text-muted-foreground\">{s}</code>\n          <span className=\"h-4 bg-primary\" style={{ width: `var(--spacing-${s})` }} />\n        </div>\n      ))}\n    </div>\n    <div className=\"flex gap-m\">\n      {RADIUS.map((r) => (\n        <div key={r} className=\"flex flex-col items-center gap-xxs\">\n          <span\n            className=\"size-20 border-2 border-primary bg-secondary\"\n            style={{ borderRadius: `var(--radius-${r})` }}\n          />\n          <code className=\"text-lg2\">rounded-{r}</code>\n        </div>\n      ))}\n    </div>\n  </div>\n);",
+          "template": [
+            "const SpacingAndRadius = () => (\n  <div className=\"flex flex-col gap-xl\">\n    <div className=\"flex flex-col gap-xxs\">\n      {SPACING.map((s) => (\n        <div key={s} className=\"flex items-center gap-s\">\n          <code className=\"w-24 text-lg2 text-muted-foreground\">{s}</code>\n          <span className=\"h-4 bg-primary\" style={{ width: `var(--spacing-${s})` }} />\n        </div>\n      ))}\n    </div>\n    <div className=\"flex gap-m\">\n      {RADIUS.map((r) => (\n        <div key={r} className=\"flex flex-col items-center gap-xxs\">\n          <span\n            className=\"size-20 border-2 border-primary bg-secondary\"\n            style={{ borderRadius: `var(--radius-${r})` }}\n          />\n          <code className=\"text-lg2\">rounded-{r}</code>\n        </div>\n      ))}\n    </div>\n  </div>\n);"
+          ],
+          "description": "Spacing (`p-m`, `gap-s` …) and corner radius (`rounded-sm` …; Figma s → sm, m → md) from Figma Primitives."
+        },
+        "foundations--icons": {
+          "id": "foundations--icons",
+          "name": "Icons",
+          "snippet": "const Icons = () => (\n  <div className=\"flex flex-col gap-s\">\n    {([\"regular\", \"fill\", \"duotone\"] as const).map((w) => (\n      <div key={w} className=\"flex items-center gap-m\">\n        <code className=\"w-24 text-lg2 text-muted-foreground\">{w}</code>\n        {[FileArrowDown, MagnifyingGlass, Bell, CheckCircle, WarningCircle].map((I, i) => (\n          <I key={i} size={32} weight={w} />\n        ))}\n        <ArrowRight size={32} weight={w} className=\"rtl:-scale-x-100\" />\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const Icons = () => (\n  <div className=\"flex flex-col gap-s\">\n    {([\"regular\", \"fill\", \"duotone\"] as const).map((w) => (\n      <div key={w} className=\"flex items-center gap-m\">\n        <code className=\"w-24 text-lg2 text-muted-foreground\">{w}</code>\n        {[FileArrowDown, MagnifyingGlass, Bell, CheckCircle, WarningCircle].map((I, i) => (\n          <I key={i} size={32} weight={w} />\n        ))}\n        <ArrowRight size={32} weight={w} className=\"rtl:-scale-x-100\" />\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Icons come from @phosphor-icons/react. Figma Line = weight \"regular\", Filled = \"fill\", Duotone = \"duotone\"."
+        },
+        "foundations--all-icons": {
+          "id": "foundations--all-icons",
+          "name": "All icons",
+          "snippet": "const AllIcons = () => <IconLibrary />;",
+          "template": [
+            "const AllIcons = () => <IconLibrary />;"
+          ],
+          "description": "Every icon in the Figma library (about 1,500 icons × Line / Filled / Duotone).\nSearch by name, pick the Figma style, and click an icon to copy its code."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

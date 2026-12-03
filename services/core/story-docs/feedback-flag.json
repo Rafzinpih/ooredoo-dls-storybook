@@ -1,0 +1,108 @@
+{
+  "components": {
+    "feedback-flag": {
+      "id": "feedback-flag",
+      "name": "Flag",
+      "path": "./src/components/flag/flag.stories.tsx",
+      "import": "import { Flag } from '@ooredoo/dls-react';",
+      "stories": {
+        "feedback-flag--promo": {
+          "id": "feedback-flag--promo",
+          "name": "Promo",
+          "snippet": "const Promo = () => <Flag variant=\"promo\" alignment=\"middle\">Title</Flag>;",
+          "template": [
+            "const Promo = () => <Flag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"promo\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "alignment",
+              "text": " alignment=\"middle\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "alignment",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Title"
+            },
+            "</Flag>;"
+          ]
+        },
+        "feedback-flag--on-a-card": {
+          "id": "feedback-flag--on-a-card",
+          "name": "On a card (top)",
+          "snippet": "const OnACard = () => (\n  <div className=\"relative w-60 pt-6.75\">\n    <Flag variant=\"promo\" alignment=\"top\" className=\"absolute start-m top-0\">\n      -20%\n    </Flag>\n    <div className=\"relative rounded-md border bg-card p-m text-b2\">Card content</div>\n  </div>\n);",
+          "template": [
+            "const OnACard = () => (\n  <div className=\"relative w-60 pt-6.75\">\n    <Flag variant=\"promo\" alignment=\"top\" className=\"absolute start-m top-0\">\n      -20%\n    </Flag>\n    <div className=\"relative rounded-md border bg-card p-m text-b2\">Card content</div>\n  </div>\n);"
+          ]
+        },
+        "feedback-flag--all-variants": {
+          "id": "feedback-flag--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col gap-xl\">\n    {([\"top\", \"middle\", \"bottom\"] as const).map((a) => (\n      <div key={a} className=\"flex items-start gap-xxl\">\n        {TYPES.map((t) => (\n          <Flag key={t} variant={t} alignment={a}>\n            Title\n          </Flag>\n        ))}\n      </div>\n    ))}\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col gap-xl\">\n    {([\"top\", \"middle\", \"bottom\"] as const).map((a) => (\n      <div key={a} className=\"flex items-start gap-xxl\">\n        {TYPES.map((t) => (\n          <Flag key={t} variant={t} alignment={a}>\n            Title\n          </Flag>\n        ))}\n      </div>\n    ))}\n  </div>\n);"
+          ],
+          "description": "Same grid as Figma: Top / Middle / Bottom × six types."
+        },
+        "feedback-flag--arabic": {
+          "id": "feedback-flag--arabic",
+          "name": "Arabic",
+          "snippet": "const Arabic = () => <Flag variant=\"promo\" alignment=\"middle\">جديد</Flag>;",
+          "template": [
+            "const Arabic = () => <Flag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"promo\"",
+              "space": " "
+            },
+            {
+              "kind": "attr",
+              "arg": "alignment",
+              "text": " alignment=\"middle\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "alignment",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "جديد"
+            },
+            "</Flag>;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

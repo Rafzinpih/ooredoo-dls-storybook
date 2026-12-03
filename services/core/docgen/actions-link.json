@@ -1,0 +1,211 @@
+{
+  "components": {
+    "actions-link": {
+      "id": "actions-link",
+      "path": "./src/components/link/link.stories.tsx",
+      "name": "Link",
+      "description": "Ooredoo text link. Use it to **navigate** (to a page, section or file).\nFor actions that don't navigate, use `Button variant=\"tertiary\"`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Link",
+        "exportName": "Link",
+        "filePath": "src/components/link/link.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"floating\" | \"inline\"",
+              "value": [
+                {
+                  "value": "\"floating\""
+                },
+                {
+                  "value": "\"inline\""
+                }
+              ]
+            },
+            "description": "Figma `Type`: `floating` = stand-alone link, `inline` = inside running text.",
+            "defaultValue": {
+              "value": "\"floating\""
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "leadingIcon": {
+            "name": "leadingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon before the text (Figma: `Show Icons` + `Show Leading Icon`). Figma's default is `<Plus />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "trailingIcon": {
+            "name": "trailingIcon",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "Icon after the text (Figma: `Show Icons` + `Show Trailing Icon`). Figma's default is `<CaretRight className=\"rtl:-scale-x-100\" />`.",
+            "defaultValue": null,
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "disabled": {
+            "name": "disabled",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Figma `State=Disabled`. Removes the href and blocks clicks/keyboard.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          },
+          "asChild": {
+            "name": "asChild",
+            "required": false,
+            "type": {
+              "name": "boolean"
+            },
+            "description": "Render your router's link component (e.g. `<NextLink>`) with Link styling. Icons aren't added in this mode.",
+            "defaultValue": {
+              "value": "false"
+            },
+            "parent": {
+              "name": "LinkProps",
+              "fileName": "src/components/link/link.tsx"
+            },
+            "declarations": [
+              {
+                "name": "LinkProps",
+                "fileName": "src/components/link/link.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Figma `Type`: `floating` = stand-alone link, `inline` = inside running text.",
+          "type": {
+            "required": false,
+            "raw": "\"floating\" | \"inline\"",
+            "name": "enum",
+            "value": [
+              "floating",
+              "inline"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"floating\" | \"inline\""
+            },
+            "defaultValue": {
+              "summary": "\"floating\""
+            }
+          }
+        },
+        "leadingIcon": {
+          "name": "leadingIcon",
+          "description": "Icon before the text (Figma: `Show Icons` + `Show Leading Icon`). Figma's default is `<Plus />`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "trailingIcon": {
+          "name": "trailingIcon",
+          "description": "Icon after the text (Figma: `Show Icons` + `Show Trailing Icon`). Figma's default is `<CaretRight className=\"rtl:-scale-x-100\" />`.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        },
+        "disabled": {
+          "name": "disabled",
+          "description": "Figma `State=Disabled`. Removes the href and blocks clicks/keyboard.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        },
+        "asChild": {
+          "name": "asChild",
+          "description": "Render your router's link component (e.g. `<NextLink>`) with Link styling. Icons aren't added in this mode.",
+          "type": {
+            "required": false,
+            "name": "boolean"
+          },
+          "table": {
+            "type": {
+              "summary": "boolean"
+            },
+            "defaultValue": {
+              "summary": "false"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "components": {
+    "feedback-flag": {
+      "id": "feedback-flag",
+      "path": "./src/components/flag/flag.stories.tsx",
+      "name": "Flag",
+      "description": "A short coloured tab on a card or image: promos, \"New\", stock status.\nFor a status pill inside content use `Label`; for a full message use `InlineMessage`.",
+      "jsDocTags": {},
+      "reactComponentMeta": {
+        "displayName": "Flag",
+        "exportName": "Flag",
+        "filePath": "src/components/flag/flag.tsx",
+        "props": {
+          "variant": {
+            "name": "variant",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"promo\" | \"informative\" | \"warning\" | \"danger\" | \"success\" | \"neutral\"",
+              "value": [
+                {
+                  "value": "\"promo\""
+                },
+                {
+                  "value": "\"informative\""
+                },
+                {
+                  "value": "\"warning\""
+                },
+                {
+                  "value": "\"danger\""
+                },
+                {
+                  "value": "\"success\""
+                },
+                {
+                  "value": "\"neutral\""
+                }
+              ]
+            },
+            "description": "Colour/meaning (Figma: `Type`).",
+            "defaultValue": {
+              "value": "\"promo\""
+            },
+            "parent": {
+              "name": "FlagProps",
+              "fileName": "src/components/flag/flag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FlagProps",
+                "fileName": "src/components/flag/flag.tsx"
+              }
+            ]
+          },
+          "alignment": {
+            "name": "alignment",
+            "required": false,
+            "type": {
+              "name": "enum",
+              "raw": "\"top\" | \"middle\" | \"bottom\"",
+              "value": [
+                {
+                  "value": "\"top\""
+                },
+                {
+                  "value": "\"middle\""
+                },
+                {
+                  "value": "\"bottom\""
+                }
+              ]
+            },
+            "description": "Edge it's attached to (Figma: `Alignment`).",
+            "defaultValue": {
+              "value": "\"middle\""
+            },
+            "parent": {
+              "name": "FlagProps",
+              "fileName": "src/components/flag/flag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FlagProps",
+                "fileName": "src/components/flag/flag.tsx"
+              }
+            ]
+          },
+          "children": {
+            "name": "children",
+            "required": false,
+            "type": {
+              "name": "ReactNode"
+            },
+            "description": "The flag text (Figma: the \"Hint\" text layer). Keep it to one or two words.",
+            "defaultValue": null,
+            "parent": {
+              "name": "FlagProps",
+              "fileName": "src/components/flag/flag.tsx"
+            },
+            "declarations": [
+              {
+                "name": "FlagProps",
+                "fileName": "src/components/flag/flag.tsx"
+              }
+            ]
+          }
+        }
+      },
+      "argTypes": {
+        "variant": {
+          "name": "variant",
+          "description": "Colour/meaning (Figma: `Type`).",
+          "type": {
+            "required": false,
+            "raw": "\"promo\" | \"informative\" | \"warning\" | \"danger\" | \"success\" | \"neutral\"",
+            "name": "enum",
+            "value": [
+              "promo",
+              "informative",
+              "warning",
+              "danger",
+              "success",
+              "neutral"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"promo\" | \"informative\" | \"warning\" | \"danger\" | \"success\" | \"neutral\""
+            },
+            "defaultValue": {
+              "summary": "\"promo\""
+            }
+          }
+        },
+        "alignment": {
+          "name": "alignment",
+          "description": "Edge it's attached to (Figma: `Alignment`).",
+          "type": {
+            "required": false,
+            "raw": "\"top\" | \"middle\" | \"bottom\"",
+            "name": "enum",
+            "value": [
+              "top",
+              "middle",
+              "bottom"
+            ]
+          },
+          "table": {
+            "type": {
+              "summary": "\"top\" | \"middle\" | \"bottom\""
+            },
+            "defaultValue": {
+              "summary": "\"middle\""
+            }
+          }
+        },
+        "children": {
+          "name": "children",
+          "description": "The flag text (Figma: the \"Hint\" text layer). Keep it to one or two words.",
+          "type": {
+            "required": false,
+            "name": "other",
+            "value": "ReactNode"
+          },
+          "table": {
+            "type": {
+              "summary": "ReactNode"
+            }
+          }
+        }
+      }
+    }
+  }
+}

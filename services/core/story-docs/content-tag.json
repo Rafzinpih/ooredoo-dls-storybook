@@ -1,0 +1,63 @@
+{
+  "components": {
+    "content-tag": {
+      "id": "content-tag",
+      "name": "Tag",
+      "path": "./src/components/tag/tag.stories.tsx",
+      "import": "import { Tag } from '@ooredoo/dls-react';",
+      "stories": {
+        "content-tag--limited-offer": {
+          "id": "content-tag--limited-offer",
+          "name": "Limited Offer",
+          "snippet": "const LimitedOffer = () => <Tag variant=\"limited-offer\">Limited Offer</Tag>;",
+          "template": [
+            "const LimitedOffer = () => <Tag",
+            {
+              "kind": "attr",
+              "arg": "variant",
+              "text": " variant=\"limited-offer\"",
+              "space": " "
+            },
+            {
+              "kind": "attrs",
+              "spread": true,
+              "except": [
+                "variant",
+                "children"
+              ],
+              "separator": " ",
+              "text": "",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "text",
+              "arg": "children",
+              "text": "Limited Offer"
+            },
+            "</Tag>;"
+          ]
+        },
+        "content-tag--all-variants": {
+          "id": "content-tag--all-variants",
+          "name": "All variants (Figma grid)",
+          "snippet": "const AllVariants = () => (\n  <div className=\"flex flex-col items-start gap-s\">\n    <Tag variant=\"limited-offer\">Limited Offer</Tag>\n    <Tag variant=\"bonus-offer\">Bonus Offer</Tag>\n    <Tag variant=\"for-you\">For You</Tag>\n    <Tag variant=\"make-your-own-plan\">Make Your Own Plan</Tag>\n    <Tag variant=\"current-plan\">Current Plan</Tag>\n  </div>\n);",
+          "template": [
+            "const AllVariants = () => (\n  <div className=\"flex flex-col items-start gap-s\">\n    <Tag variant=\"limited-offer\">Limited Offer</Tag>\n    <Tag variant=\"bonus-offer\">Bonus Offer</Tag>\n    <Tag variant=\"for-you\">For You</Tag>\n    <Tag variant=\"make-your-own-plan\">Make Your Own Plan</Tag>\n    <Tag variant=\"current-plan\">Current Plan</Tag>\n  </div>\n);"
+          ],
+          "description": "All five Figma types."
+        },
+        "content-tag--on-a-card": {
+          "id": "content-tag--on-a-card",
+          "name": "On a card",
+          "snippet": "const OnACard = () => (\n  <div className=\"flex w-72 flex-col items-start\">\n    <Tag variant=\"current-plan\" className=\"ms-s\">\n      Current Plan\n    </Tag>\n    <div className=\"-mt-m w-full rounded-sm border bg-card p-m text-b2\">Shahry 100 · 50 GB</div>\n  </div>\n);",
+          "template": [
+            "const OnACard = () => (\n  <div className=\"flex w-72 flex-col items-start\">\n    <Tag variant=\"current-plan\" className=\"ms-s\">\n      Current Plan\n    </Tag>\n    <div className=\"-mt-m w-full rounded-sm border bg-card p-m text-b2\">Shahry 100 · 50 GB</div>\n  </div>\n);"
+          ],
+          "description": "How it's meant to be used: tucked on top of a card."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

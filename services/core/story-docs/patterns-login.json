@@ -1,0 +1,182 @@
+{
+  "components": {
+    "patterns-login": {
+      "id": "patterns-login",
+      "name": "Login",
+      "path": "./src/patterns/login/login.stories.tsx",
+      "import": "import {\n  CheckEmail,\n  ForgotPassword,\n  LoginLanding,\n  LoginWithMobile,\n  LoginWithPassword,\n  PasswordChanged,\n  QatarId,\n  ResetPassword,\n  VerifyCode,\n} from '@ooredoo/dls-react';\nimport { EnvelopeSimpleOpen, ShieldCheck } from '@phosphor-icons/react';",
+      "stories": {
+        "patterns-login--landing": {
+          "id": "patterns-login--landing",
+          "name": "Landing",
+          "snippet": "const Landing = () => (\n  <LoginLanding\n    {...shell}\n    onLogin={log(\"login\")}\n    onSignUp={log(\"sign up\")}\n    onBusinessSignUp={log(\"business\")}\n    onRechargeOrPay={log(\"recharge\")}\n  />\n);",
+          "template": [
+            "const Landing = () => (\n  <LoginLanding\n    {...shell}\n    onLogin={log(\"login\")}\n    onSignUp={log(\"sign up\")}\n    onBusinessSignUp={log(\"business\")}\n    onRechargeOrPay={log(\"recharge\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--login-password": {
+          "id": "patterns-login--login-password",
+          "name": "Login with password",
+          "snippet": "const LoginPassword = () => <LoginWithPassword {...shell} onSubmit={log(\"submit\")} onForgotPassword={log(\"forgot\")} />;",
+          "template": [
+            "const LoginPassword = () => <LoginWithPassword {...shell} onSubmit={log(\"submit\")} onForgotPassword={log(\"forgot\")} />;"
+          ]
+        },
+        "patterns-login--login-password-error": {
+          "id": "patterns-login--login-password-error",
+          "name": "Login with password · error",
+          "snippet": "const LoginPasswordError = () => (\n  <LoginWithPassword\n    {...shell}\n    defaultValues={{ username: \"ahmad88@gmail.com\", password: \"wrongpass\" }}\n    error=\"The username or password is incorrect. Please try again.\"\n    onForgotPassword={log(\"forgot\")}\n  />\n);",
+          "template": [
+            "const LoginPasswordError = () => (\n  <LoginWithPassword\n    {...shell}\n    defaultValues={{ username: \"ahmad88@gmail.com\", password: \"wrongpass\" }}\n    error=\"The username or password is incorrect. Please try again.\"\n    onForgotPassword={log(\"forgot\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--forgot": {
+          "id": "patterns-login--forgot",
+          "name": "Forgot password",
+          "snippet": "const Forgot = () => <ForgotPassword {...flow} onSubmit={log(\"submit\")} />;",
+          "template": [
+            "const Forgot = () => <ForgotPassword {...flow} onSubmit={log(\"submit\")} />;"
+          ]
+        },
+        "patterns-login--check-your-email": {
+          "id": "patterns-login--check-your-email",
+          "name": "Forgot password · check your email",
+          "snippet": "const CheckYourEmail = () => (\n  <CheckEmail\n    email=\"ah****@gmail.com\"\n    illustration={MailArt}\n    onDone={log(\"done\")}\n    onResend={log(\"resend\")}\n    onClose={log(\"close\")}\n  />\n);",
+          "template": [
+            "const CheckYourEmail = () => (\n  <CheckEmail\n    email=\"ah****@gmail.com\"\n    illustration={MailArt}\n    onDone={log(\"done\")}\n    onResend={log(\"resend\")}\n    onClose={log(\"close\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--reset": {
+          "id": "patterns-login--reset",
+          "name": "Reset password",
+          "snippet": "const Reset = () => <ResetPassword {...shell} account=\"ah*****@gmail.com\" onSubmit={log(\"submit\")} />;",
+          "template": [
+            "const Reset = () => <ResetPassword {...shell} account=\"ah*****@gmail.com\" onSubmit={log(\"submit\")} />;"
+          ]
+        },
+        "patterns-login--changed": {
+          "id": "patterns-login--changed",
+          "name": "Reset password · changed",
+          "snippet": "const Changed = () => (\n  <PasswordChanged name=\"Ahmad\" illustration={ShieldArt} onLogin={log(\"login\")} onClose={log(\"close\")} />\n);",
+          "template": [
+            "const Changed = () => (\n  <PasswordChanged name=\"Ahmad\" illustration={ShieldArt} onLogin={log(\"login\")} onClose={log(\"close\")} />\n);"
+          ]
+        },
+        "patterns-login--login-mobile": {
+          "id": "patterns-login--login-mobile",
+          "name": "Login with mobile number",
+          "snippet": "const LoginMobile = () => <LoginWithMobile {...shell} onSubmit={log(\"submit\")} onUsePassword={log(\"use password\")} />;",
+          "template": [
+            "const LoginMobile = () => <LoginWithMobile {...shell} onSubmit={log(\"submit\")} onUsePassword={log(\"use password\")} />;"
+          ]
+        },
+        "patterns-login--enter-code": {
+          "id": "patterns-login--enter-code",
+          "name": "Login with mobile · enter code",
+          "snippet": "const EnterCode = () => (\n  <VerifyCode\n    {...flow}\n    maskedMobile=\"****921\"\n    resendSeconds={56}\n    onSubmit={log(\"code\")}\n    onResend={log(\"resend\")}\n  />\n);",
+          "template": [
+            "const EnterCode = () => (\n  <VerifyCode\n    {...flow}\n    maskedMobile=\"****921\"\n    resendSeconds={56}\n    onSubmit={log(\"code\")}\n    onResend={log(\"resend\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--qid": {
+          "id": "patterns-login--qid",
+          "name": "Qatar ID",
+          "snippet": "const QID = () => <QatarId {...flow} serviceNumber=\"59929772\" onSubmit={log(\"qid\")} />;",
+          "template": [
+            "const QID = () => <QatarId {...flow} serviceNumber=\"59929772\" onSubmit={log(\"qid\")} />;"
+          ]
+        },
+        "patterns-login--qid-error": {
+          "id": "patterns-login--qid-error",
+          "name": "Qatar ID · error",
+          "snippet": "const QIDError = () => (\n  <QatarId {...flow} serviceNumber=\"59929772\" error=\"This Qatar ID doesn’t match the service number.\" />\n);",
+          "template": [
+            "const QIDError = () => (\n  <QatarId {...flow} serviceNumber=\"59929772\" error=\"This Qatar ID doesn’t match the service number.\" />\n);"
+          ]
+        },
+        "patterns-login--arabic": {
+          "id": "patterns-login--arabic",
+          "name": "Login with password · Arabic",
+          "snippet": "const Arabic = () => (\n  <LoginWithPassword\n    onClose={log(\"close\")}\n    onQuickAccess={log(\"quick\")}\n    languageLabel=\"English\"\n    labels={{ quickAccess: \"وصول سريع\", close: \"إغلاق\" }}\n    onForgotPassword={log(\"forgot\")}\n    copy={{\n      title: \"تسجيل الدخول إلى Ooredoo\",\n      description: \"سجّل الدخول باسم المستخدم وكلمة المرور.\",\n      username: \"البريد الإلكتروني أو اسم المستخدم\",\n      password: \"كلمة المرور\",\n      forgot: \"نسيت كلمة المرور؟\",\n      remember: \"تذكرني\",\n      submit: \"تسجيل الدخول\",\n    }}\n  />\n);",
+          "template": [
+            "const Arabic = () => (\n  <LoginWithPassword\n    onClose={log(\"close\")}\n    onQuickAccess={log(\"quick\")}\n    languageLabel=\"English\"\n    labels={{ quickAccess: \"وصول سريع\", close: \"إغلاق\" }}\n    onForgotPassword={log(\"forgot\")}\n    copy={{\n      title: \"تسجيل الدخول إلى Ooredoo\",\n      description: \"سجّل الدخول باسم المستخدم وكلمة المرور.\",\n      username: \"البريد الإلكتروني أو اسم المستخدم\",\n      password: \"كلمة المرور\",\n      forgot: \"نسيت كلمة المرور؟\",\n      remember: \"تذكرني\",\n      submit: \"تسجيل الدخول\",\n    }}\n  />\n);"
+          ]
+        },
+        "patterns-login--journey": {
+          "id": "patterns-login--journey",
+          "name": "Journey (clickable)",
+          "snippet": "const Journey = function JourneyStory() {\n  const [step, setStep] = React.useState(\"landing\");\n  const back = (to: string) => ({ onBack: () => setStep(to), onClose: () => setStep(\"landing\") });\n  switch (step) {\n    case \"password\":\n      return (\n        <LoginWithPassword\n          {...shell}\n          onClose={() => setStep(\"landing\")}\n          onSubmit={() => setStep(\"qid\")}\n          onForgotPassword={() => setStep(\"forgot\")}\n        />\n      );\n    case \"forgot\":\n      return <ForgotPassword {...back(\"password\")} onSubmit={() => setStep(\"check\")} />;\n    case \"check\":\n      return (\n        <CheckEmail\n          email=\"ah****@gmail.com\"\n          illustration={MailArt}\n          onDone={() => setStep(\"reset\")}\n          onClose={() => setStep(\"landing\")}\n        />\n      );\n    case \"reset\":\n      return (\n        <ResetPassword\n          {...shell}\n          onClose={() => setStep(\"landing\")}\n          account=\"ah*****@gmail.com\"\n          onSubmit={() => setStep(\"changed\")}\n        />\n      );\n    case \"changed\":\n      return (\n        <PasswordChanged\n          name=\"Ahmad\"\n          illustration={ShieldArt}\n          onLogin={() => setStep(\"password\")}\n          onClose={() => setStep(\"landing\")}\n        />\n      );\n    case \"mobile\":\n      return (\n        <LoginWithMobile\n          {...shell}\n          onClose={() => setStep(\"landing\")}\n          onSubmit={() => setStep(\"code\")}\n          onUsePassword={() => setStep(\"password\")}\n        />\n      );\n    case \"code\":\n      return <VerifyCode {...back(\"mobile\")} maskedMobile=\"****921\" onSubmit={() => setStep(\"qid\")} />;\n    case \"qid\":\n      return <QatarId {...back(\"landing\")} serviceNumber=\"59929772\" onSubmit={() => setStep(\"landing\")} />;\n    default:\n      return (\n        <LoginLanding {...shell} onLogin={() => setStep(\"password\")} onSignUp={() => setStep(\"mobile\")} />\n      );\n  }\n};",
+          "template": [
+            "const Journey = function JourneyStory() {\n  const [step, setStep] = React.useState(\"landing\");\n  const back = (to: string) => ({ onBack: () => setStep(to), onClose: () => setStep(\"landing\") });\n  switch (step) {\n    case \"password\":\n      return (\n        <LoginWithPassword\n          {...shell}\n          onClose={() => setStep(\"landing\")}\n          onSubmit={() => setStep(\"qid\")}\n          onForgotPassword={() => setStep(\"forgot\")}\n        />\n      );\n    case \"forgot\":\n      return <ForgotPassword {...back(\"password\")} onSubmit={() => setStep(\"check\")} />;\n    case \"check\":\n      return (\n        <CheckEmail\n          email=\"ah****@gmail.com\"\n          illustration={MailArt}\n          onDone={() => setStep(\"reset\")}\n          onClose={() => setStep(\"landing\")}\n        />\n      );\n    case \"reset\":\n      return (\n        <ResetPassword\n          {...shell}\n          onClose={() => setStep(\"landing\")}\n          account=\"ah*****@gmail.com\"\n          onSubmit={() => setStep(\"changed\")}\n        />\n      );\n    case \"changed\":\n      return (\n        <PasswordChanged\n          name=\"Ahmad\"\n          illustration={ShieldArt}\n          onLogin={() => setStep(\"password\")}\n          onClose={() => setStep(\"landing\")}\n        />\n      );\n    case \"mobile\":\n      return (\n        <LoginWithMobile\n          {...shell}\n          onClose={() => setStep(\"landing\")}\n          onSubmit={() => setStep(\"code\")}\n          onUsePassword={() => setStep(\"password\")}\n        />\n      );\n    case \"code\":\n      return <VerifyCode {...back(\"mobile\")} maskedMobile=\"****921\" onSubmit={() => setStep(\"qid\")} />;\n    case \"qid\":\n      return <QatarId {...back(\"landing\")} serviceNumber=\"59929772\" onSubmit={() => setStep(\"landing\")} />;\n    default:\n      return (\n        <LoginLanding {...shell} onLogin={() => setStep(\"password\")} onSignUp={() => setStep(\"mobile\")} />\n      );\n  }\n};"
+          ],
+          "description": "Clickable journey: landing → password login → forgot → check e-mail → reset → changed; or mobile → code."
+        },
+        "patterns-login--desktop-landing": {
+          "id": "patterns-login--desktop-landing",
+          "name": "Desktop · Landing",
+          "snippet": "const DesktopLanding = () => (\n  <LoginLanding\n    {...shell}\n    onLogin={log(\"login\")}\n    onSignUp={log(\"sign up\")}\n    onBusinessSignUp={log(\"business\")}\n  />\n);",
+          "template": [
+            "const DesktopLanding = () => (\n  <LoginLanding\n    {...shell}\n    onLogin={log(\"login\")}\n    onSignUp={log(\"sign up\")}\n    onBusinessSignUp={log(\"business\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--desktop-login": {
+          "id": "patterns-login--desktop-login",
+          "name": "Desktop · Login with password",
+          "snippet": "const DesktopLogin = () => <LoginWithPassword {...shell} onSubmit={log(\"submit\")} onForgotPassword={log(\"forgot\")} />;",
+          "template": [
+            "const DesktopLogin = () => <LoginWithPassword {...shell} onSubmit={log(\"submit\")} onForgotPassword={log(\"forgot\")} />;"
+          ]
+        },
+        "patterns-login--desktop-forgot": {
+          "id": "patterns-login--desktop-forgot",
+          "name": "Desktop · Forgot password",
+          "snippet": "const DesktopForgot = () => (\n  <ForgotPassword\n    {...shell}\n    {...flow}\n    aside={\n      <Art>\n        <ShieldCheck weight=\"duotone\" />\n      </Art>\n    }\n    onSubmit={log(\"submit\")}\n  />\n);",
+          "template": [
+            "const DesktopForgot = () => (\n  <ForgotPassword\n    {...shell}\n    {...flow}\n    aside={\n      <Art>\n        <ShieldCheck weight=\"duotone\" />\n      </Art>\n    }\n    onSubmit={log(\"submit\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--desktop-check-email": {
+          "id": "patterns-login--desktop-check-email",
+          "name": "Desktop · Check your email",
+          "snippet": "const DesktopCheckEmail = () => (\n  <CheckEmail\n    email=\"ah*****@gmail.com\"\n    illustration={<Art>{MailArt}</Art>}\n    onDone={log(\"done\")}\n    onResend={log(\"resend\")}\n    onClose={log(\"close\")}\n  />\n);",
+          "template": [
+            "const DesktopCheckEmail = () => (\n  <CheckEmail\n    email=\"ah*****@gmail.com\"\n    illustration={<Art>{MailArt}</Art>}\n    onDone={log(\"done\")}\n    onResend={log(\"resend\")}\n    onClose={log(\"close\")}\n  />\n);"
+          ]
+        },
+        "patterns-login--desktop-reset": {
+          "id": "patterns-login--desktop-reset",
+          "name": "Desktop · Reset password",
+          "snippet": "const DesktopReset = () => <ResetPassword {...shell} account=\"ah*****@gmail.com\" onSubmit={log(\"submit\")} />;",
+          "template": [
+            "const DesktopReset = () => <ResetPassword {...shell} account=\"ah*****@gmail.com\" onSubmit={log(\"submit\")} />;"
+          ]
+        },
+        "patterns-login--desktop-login-mobile": {
+          "id": "patterns-login--desktop-login-mobile",
+          "name": "Desktop · Login with mobile number",
+          "snippet": "const DesktopLoginMobile = () => <LoginWithMobile {...shell} onSubmit={log(\"submit\")} onUsePassword={log(\"use password\")} />;",
+          "template": [
+            "const DesktopLoginMobile = () => <LoginWithMobile {...shell} onSubmit={log(\"submit\")} onUsePassword={log(\"use password\")} />;"
+          ]
+        },
+        "patterns-login--desktop-code": {
+          "id": "patterns-login--desktop-code",
+          "name": "Desktop · Enter code",
+          "snippet": "const DesktopCode = () => <VerifyCode {...shell} {...flow} maskedMobile=\"****921\" onSubmit={log(\"code\")} />;",
+          "template": [
+            "const DesktopCode = () => <VerifyCode {...shell} {...flow} maskedMobile=\"****921\" onSubmit={log(\"code\")} />;"
+          ]
+        },
+        "patterns-login--desktop-qid": {
+          "id": "patterns-login--desktop-qid",
+          "name": "Desktop · Qatar ID",
+          "snippet": "const DesktopQID = () => <QatarId {...shell} {...flow} serviceNumber=\"59929772\" onSubmit={log(\"qid\")} />;",
+          "template": [
+            "const DesktopQID = () => <QatarId {...shell} {...flow} serviceNumber=\"59929772\" onSubmit={log(\"qid\")} />;"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
